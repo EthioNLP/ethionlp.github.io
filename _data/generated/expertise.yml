@@ -1,7 +1,7 @@
 totals:
-  members: 16
+  members: 18
   languages: 8
-  unmapped: 2
+  unmapped: 12
 method: 'Hugging Face language tags are taken as given. For publications and repositories the language
   is inferred by matching its name, and the spellings that name is actually written with, as whole words
   in the title, abstract, description and topics. Broad multilingual work is excluded: contributing to
@@ -12,19 +12,19 @@ per_member:
   name: Seid Muhie Yimam
   languages:
   - name: Amharic
-    total: 39
+    total: 42
     artifacts: 4
-    papers: 31
+    papers: 34
     repos: 4
   - name: Tigrinya
+    total: 6
+    artifacts: 1
+    papers: 5
+    repos: 0
+  - name: Afaan Oromo
     total: 5
     artifacts: 1
     papers: 4
-    repos: 0
-  - name: Afaan Oromo
-    total: 4
-    artifacts: 1
-    papers: 3
     repos: 0
   - name: Ge'ez
     total: 4
@@ -55,14 +55,14 @@ per_member:
   tracks:
   - data
   - applications
-  - models
   - evaluation
+  - models
 - slug: israel-abebe-azime
   name: Israel Abebe Azime
   languages:
   - name: Amharic
-    total: 20
-    artifacts: 6
+    total: 21
+    artifacts: 7
     papers: 8
     repos: 6
   - name: Afaan Oromo
@@ -93,16 +93,16 @@ per_member:
   top: Amharic
   tracks:
   - models
+  - applications
   - evaluation
   - data
-  - applications
 - slug: tadesse-destaw-belay
   name: Tadesse Destaw Belay
   languages:
   - name: Amharic
-    total: 18
+    total: 19
     artifacts: 2
-    papers: 16
+    papers: 17
     repos: 0
   - name: Tigrinya
     total: 5
@@ -131,10 +131,49 @@ per_member:
     repos: 0
   top: Amharic
   tracks:
+  - applications
+  - data
   - models
+  - evaluation
+- slug: abinew-ali-ayele
+  name: Abinew Ali Ayele
+  languages:
+  - name: Amharic
+    total: 19
+    artifacts: 0
+    papers: 19
+    repos: 0
+  - name: Tigrinya
+    total: 4
+    artifacts: 0
+    papers: 4
+    repos: 0
+  - name: Afaan Oromo
+    total: 3
+    artifacts: 0
+    papers: 3
+    repos: 0
+  - name: Ge'ez
+    total: 2
+    artifacts: 0
+    papers: 2
+    repos: 0
+  - name: Somali
+    total: 1
+    artifacts: 0
+    papers: 1
+    repos: 0
+  - name: Wolaytta
+    total: 1
+    artifacts: 0
+    papers: 1
+    repos: 0
+  top: Amharic
+  tracks:
   - applications
   - data
   - evaluation
+  - models
 - slug: michael-melese
   name: Michael Melese
   languages:
@@ -173,52 +212,41 @@ per_member:
   - applications
   - data
   - models
-- slug: abinew-ali-ayele
-  name: Abinew Ali Ayele
+- slug: hellina-hailu-nigatu
+  name: Hellina Hailu Nigatu
   languages:
   - name: Amharic
-    total: 16
+    total: 12
     artifacts: 0
-    papers: 16
-    repos: 0
+    papers: 11
+    repos: 1
   - name: Tigrinya
-    total: 3
+    total: 7
     artifacts: 0
-    papers: 3
+    papers: 7
     repos: 0
   - name: Afaan Oromo
-    total: 2
+    total: 4
     artifacts: 0
-    papers: 2
+    papers: 4
     repos: 0
   - name: Ge'ez
     total: 2
     artifacts: 0
-    papers: 2
-    repos: 0
-  - name: Somali
-    total: 1
-    artifacts: 0
     papers: 1
-    repos: 0
-  - name: Wolaytta
-    total: 1
-    artifacts: 0
-    papers: 1
-    repos: 0
+    repos: 1
   top: Amharic
   tracks:
   - applications
-  - data
   - evaluation
-  - models
+  - data
 - slug: atnafu-lambebo-tonja
   name: Atnafu Lambebo Tonja
   languages:
   - name: Amharic
-    total: 7
+    total: 8
     artifacts: 2
-    papers: 5
+    papers: 6
     repos: 0
   - name: Wolaytta
     total: 5
@@ -250,34 +278,6 @@ per_member:
   - data
   - applications
   - models
-- slug: hellina-hailu-nigatu
-  name: Hellina Hailu Nigatu
-  languages:
-  - name: Amharic
-    total: 9
-    artifacts: 0
-    papers: 8
-    repos: 1
-  - name: Tigrinya
-    total: 5
-    artifacts: 0
-    papers: 5
-    repos: 0
-  - name: Afaan Oromo
-    total: 3
-    artifacts: 0
-    papers: 3
-    repos: 0
-  - name: Ge'ez
-    total: 2
-    artifacts: 0
-    papers: 1
-    repos: 1
-  top: Amharic
-  tracks:
-  - applications
-  - evaluation
-  - data
 - slug: walelign-tewabe-sewunetie
   name: Walelign Tewabe Sewunetie
   languages:
@@ -353,20 +353,21 @@ per_member:
   name: Henok Biadglign Ademtew
   languages:
   - name: Amharic
-    total: 6
+    total: 7
     artifacts: 2
-    papers: 1
+    papers: 2
     repos: 3
   - name: Ge'ez
-    total: 2
+    total: 1
     artifacts: 0
-    papers: 2
+    papers: 1
     repos: 0
   top: Amharic
   tracks:
   - applications
   - data
   - evaluation
+  - models
 - slug: moges-ahmed-mehamed
   name: Moges Ahmed Mehamed
   languages:
@@ -427,9 +428,9 @@ per_member:
   top: Amharic
   tracks:
   - evaluation
-  - models
   - applications
   - data
+  - models
 - slug: yonas-chanie
   name: Yonas Chanie
   languages:
@@ -495,6 +496,27 @@ per_member:
   - models
   - applications
   - evaluation
+- slug: mulugeta-atsbaha
+  name: Mulugeta Atsbaha
+  languages:
+  - name: Tigrinya
+    total: 1
+    artifacts: 0
+    papers: 1
+    repos: 0
+  top: Tigrinya
+  tracks: []
+- slug: nardos-evakise
+  name: Nardos Evakise
+  languages:
+  - name: Amharic
+    total: 1
+    artifacts: 0
+    papers: 0
+    repos: 1
+  top: Amharic
+  tracks:
+  - models
 - slug: zulkif-azher-fereh
   name: ZULKIF AZHER FEREH
   languages:
@@ -513,40 +535,46 @@ per_language:
   people:
   - slug: seid-muhie-yimam
     name: Seid Muhie Yimam
-    total: 39
+    total: 42
     artifacts: 4
-    papers: 31
+    papers: 34
     repos: 4
   - slug: israel-abebe-azime
     name: Israel Abebe Azime
-    total: 20
-    artifacts: 6
+    total: 21
+    artifacts: 7
     papers: 8
     repos: 6
-  - slug: tadesse-destaw-belay
-    name: Tadesse Destaw Belay
-    total: 18
-    artifacts: 2
-    papers: 16
-    repos: 0
   - slug: abinew-ali-ayele
     name: Abinew Ali Ayele
-    total: 16
+    total: 19
     artifacts: 0
-    papers: 16
+    papers: 19
     repos: 0
+  - slug: tadesse-destaw-belay
+    name: Tadesse Destaw Belay
+    total: 19
+    artifacts: 2
+    papers: 17
+    repos: 0
+  - slug: hellina-hailu-nigatu
+    name: Hellina Hailu Nigatu
+    total: 12
+    artifacts: 0
+    papers: 11
+    repos: 1
   - slug: michael-melese
     name: Michael Melese
     total: 10
     artifacts: 0
     papers: 10
     repos: 0
-  - slug: hellina-hailu-nigatu
-    name: Hellina Hailu Nigatu
-    total: 9
-    artifacts: 0
-    papers: 8
-    repos: 1
+  - slug: atnafu-lambebo-tonja
+    name: Atnafu Lambebo Tonja
+    total: 8
+    artifacts: 2
+    papers: 6
+    repos: 0
   - slug: binyam-ephrem-seyoum
     name: Binyam Ephrem Seyoum
     total: 8
@@ -559,17 +587,11 @@ per_language:
     artifacts: 1
     papers: 7
     repos: 0
-  - slug: atnafu-lambebo-tonja
-    name: Atnafu Lambebo Tonja
-    total: 7
-    artifacts: 2
-    papers: 5
-    repos: 0
   - slug: henok-biadglign-ademtew
     name: Henok Biadglign Ademtew
-    total: 6
+    total: 7
     artifacts: 2
-    papers: 1
+    papers: 2
     repos: 3
   - slug: moges-ahmed-mehamed
     name: Moges Ahmed Mehamed
@@ -595,6 +617,12 @@ per_language:
     artifacts: 0
     papers: 1
     repos: 0
+  - slug: nardos-evakise
+    name: Nardos Evakise
+    total: 1
+    artifacts: 0
+    papers: 0
+    repos: 1
   - slug: surafel-m-lakew
     name: Surafel M. Lakew
     total: 1
@@ -607,7 +635,7 @@ per_language:
     artifacts: 0
     papers: 0
     repos: 1
-  count: 16
+  count: 17
 - name: Afaan Oromo
   catalogue_name: Oromo
   iso: orm
@@ -618,26 +646,32 @@ per_language:
     artifacts: 0
     papers: 5
     repos: 0
+  - slug: seid-muhie-yimam
+    name: Seid Muhie Yimam
+    total: 5
+    artifacts: 1
+    papers: 4
+    repos: 0
+  - slug: hellina-hailu-nigatu
+    name: Hellina Hailu Nigatu
+    total: 4
+    artifacts: 0
+    papers: 4
+    repos: 0
   - slug: israel-abebe-azime
     name: Israel Abebe Azime
     total: 4
     artifacts: 1
     papers: 3
     repos: 0
-  - slug: seid-muhie-yimam
-    name: Seid Muhie Yimam
-    total: 4
-    artifacts: 1
-    papers: 3
-    repos: 0
-  - slug: atnafu-lambebo-tonja
-    name: Atnafu Lambebo Tonja
+  - slug: abinew-ali-ayele
+    name: Abinew Ali Ayele
     total: 3
     artifacts: 0
     papers: 3
     repos: 0
-  - slug: hellina-hailu-nigatu
-    name: Hellina Hailu Nigatu
+  - slug: atnafu-lambebo-tonja
+    name: Atnafu Lambebo Tonja
     total: 3
     artifacts: 0
     papers: 3
@@ -647,12 +681,6 @@ per_language:
     total: 3
     artifacts: 0
     papers: 3
-    repos: 0
-  - slug: abinew-ali-ayele
-    name: Abinew Ali Ayele
-    total: 2
-    artifacts: 0
-    papers: 2
     repos: 0
   - slug: binyam-ephrem-seyoum
     name: Binyam Ephrem Seyoum
@@ -697,21 +725,27 @@ per_language:
   people:
   - slug: hellina-hailu-nigatu
     name: Hellina Hailu Nigatu
-    total: 5
+    total: 7
     artifacts: 0
-    papers: 5
+    papers: 7
     repos: 0
   - slug: seid-muhie-yimam
     name: Seid Muhie Yimam
-    total: 5
+    total: 6
     artifacts: 1
-    papers: 4
+    papers: 5
     repos: 0
   - slug: tadesse-destaw-belay
     name: Tadesse Destaw Belay
     total: 5
     artifacts: 2
     papers: 3
+    repos: 0
+  - slug: abinew-ali-ayele
+    name: Abinew Ali Ayele
+    total: 4
+    artifacts: 0
+    papers: 4
     repos: 0
   - slug: israel-abebe-azime
     name: Israel Abebe Azime
@@ -724,12 +758,6 @@ per_language:
     total: 4
     artifacts: 0
     papers: 4
-    repos: 0
-  - slug: abinew-ali-ayele
-    name: Abinew Ali Ayele
-    total: 3
-    artifacts: 0
-    papers: 3
     repos: 0
   - slug: atnafu-lambebo-tonja
     name: Atnafu Lambebo Tonja
@@ -755,6 +783,12 @@ per_language:
     artifacts: 0
     papers: 1
     repos: 0
+  - slug: mulugeta-atsbaha
+    name: Mulugeta Atsbaha
+    total: 1
+    artifacts: 0
+    papers: 1
+    repos: 0
   - slug: surafel-m-lakew
     name: Surafel M. Lakew
     total: 1
@@ -767,7 +801,7 @@ per_language:
     artifacts: 0
     papers: 1
     repos: 0
-  count: 12
+  count: 13
 - name: Wolaytta
   catalogue_name: Wolaytta
   iso: wal
@@ -861,12 +895,6 @@ per_language:
     artifacts: 0
     papers: 1
     repos: 1
-  - slug: henok-biadglign-ademtew
-    name: Henok Biadglign Ademtew
-    total: 2
-    artifacts: 0
-    papers: 2
-    repos: 0
   - slug: tadesse-destaw-belay
     name: Tadesse Destaw Belay
     total: 2
@@ -887,6 +915,12 @@ per_language:
     repos: 0
   - slug: binyam-ephrem-seyoum
     name: Binyam Ephrem Seyoum
+    total: 1
+    artifacts: 0
+    papers: 1
+    repos: 0
+  - slug: henok-biadglign-ademtew
+    name: Henok Biadglign Ademtew
     total: 1
     artifacts: 0
     papers: 1
