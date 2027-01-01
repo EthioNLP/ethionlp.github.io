@@ -2,9 +2,9 @@
 # Regenerate with `make sync`. Curated additions belong in
 # _data/ecosystem_manual.yml instead.
 totals:
-  repos: 33
-  stars: 168
-  forks: 78
+  repos: 36
+  stars: 171
+  forks: 79
 repos:
 - id: IsraelAbebe/An-Amharic-News-Text-classification-Dataset
   owner: IsraelAbebe
@@ -22,7 +22,7 @@ repos:
   - ethiopia
   focus: data
   stars: 41
-  forks: 24
+  forks: 23
   updated: '2024-05-17'
   created: '2021-03-06'
   license: MIT
@@ -114,7 +114,7 @@ repos:
   topics: []
   focus: data
   stars: 8
-  forks: 3
+  forks: 4
   updated: '2024-07-20'
   created: '2023-07-28'
   license: null
@@ -137,7 +137,7 @@ repos:
   - data-structures
   focus: data
   stars: 7
-  forks: 2
+  forks: 1
   updated: '2024-04-14'
   created: '2022-12-28'
   license: MIT
@@ -218,12 +218,12 @@ repos:
   url: https://github.com/EthioNLP/ethionlp.github.io
   homepage: https://ethionlp.github.io
   description: Ethiopian Natural Language Processing Research
-  language: HTML
+  language: Python
   topics: []
   focus: applications
   stars: 4
-  forks: 3
-  updated: '2026-10-31'
+  forks: 5
+  updated: '2026-12-30'
   created: '2018-08-26'
   license: Apache-2.0
   archived: false
@@ -280,6 +280,23 @@ repos:
   archived: false
   owned: true
   member: israel-abebe-azime
+- id: hhnigatu/geez_script_normalization
+  owner: hhnigatu
+  name: geez_script_normalization
+  url: https://github.com/hhnigatu/geez_script_normalization
+  homepage: null
+  description: Code and Data for Paper arguing Against Homophone Normalization in Ge'ez script languages.
+  language: Python
+  topics: []
+  focus: data
+  stars: 3
+  forks: 1
+  updated: '2025-09-19'
+  created: '2025-06-22'
+  license: null
+  archived: false
+  owned: true
+  member: hellina-hailu-nigatu
 - id: yonas-g/Afaan-Oromo-Speech-to-Text-Dataset
   owner: yonas-g
   name: Afaan-Oromo-Speech-to-Text-Dataset
@@ -401,23 +418,41 @@ repos:
   archived: false
   owned: true
   member: israel-abebe-azime
-- id: hhnigatu/geez_script_normalization
-  owner: hhnigatu
-  name: geez_script_normalization
-  url: https://github.com/hhnigatu/geez_script_normalization
+- id: nardosye/amharic-llm-agent-case-study
+  owner: nardosye
+  name: amharic-llm-agent-case-study
+  url: https://github.com/nardosye/amharic-llm-agent-case-study
   homepage: null
-  description: Code and Data for Paper arguing Against Homophone Normalization in Ge'ez script languages.
-  language: Python
+  description: Engineering case study of agent-assisted Amharic LLM adaptation, independent review, failure
+    recovery, and measured outcomes.
+  language: null
   topics: []
-  focus: data
+  focus: models
   stars: 1
-  forks: 1
-  updated: '2025-09-19'
-  created: '2025-06-22'
+  forks: 0
+  updated: '2026-11-02'
+  created: '2026-11-02'
   license: null
   archived: false
   owned: true
-  member: hellina-hailu-nigatu
+  member: nardos-evakise
+- id: Abiy-Rike/ethiopianvoices
+  owner: Abiy-Rike
+  name: ethiopianvoices
+  url: https://github.com/Abiy-Rike/ethiopianvoices
+  homepage: null
+  description: null
+  language: null
+  topics: []
+  focus: applications
+  stars: 0
+  forks: 0
+  updated: '2026-10-18'
+  created: '2026-10-18'
+  license: null
+  archived: false
+  owned: true
+  member: abiy-paulos-rike
 - id: EthioNLP/Bilingual-Hate-Speech-Detection-on-Social-Media---Amharic-and-Afaan-Oromo
   owner: EthioNLP
   name: Bilingual-Hate-Speech-Detection-on-Social-Media---Amharic-and-Afaan-Oromo
@@ -503,6 +538,31 @@ repos:
   archived: false
   owned: true
   member: hellina-hailu-nigatu
+- id: matidesalegn/east-africa-health-access
+  owner: matidesalegn
+  name: east-africa-health-access
+  url: https://github.com/matidesalegn/east-africa-health-access
+  homepage: https://matidata.ethioneural.com/work/east-africa-health-access
+  description: How far is the nearest clinic? Distance to the nearest mapped health facility for 314 million
+    people in 9 East African countries, on Apache Spark, Apache Sedona and H3 with open data (HRSL population,
+    Overture Maps). Full run in 4 min 17 s on a 4-core cluster. Figures are lower bounds.
+  language: Python
+  topics:
+  - apache-sedona
+  - apache-spark
+  - data-engineering
+  - duckdb
+  - east-africa
+  - ethiopia
+  focus: data
+  stars: 0
+  forks: 0
+  updated: '2026-12-25'
+  created: '2026-12-21'
+  license: MIT
+  archived: false
+  owned: true
+  member: matiwos-desalegn
 - id: seyyaw/amharicnewsclassification
   owner: seyyaw
   name: amharicnewsclassification

@@ -3,11 +3,11 @@
 # _data/ecosystem_manual.yml instead.
 totals:
   models: 65
-  datasets: 33
-  downloads: 4459
-  likes: 38
-  multilingual: 60
-  multilingual_downloads: 106083
+  datasets: 34
+  downloads: 9262
+  likes: 54
+  multilingual: 63
+  multilingual_downloads: 125423
   languages: 8
   related: 48
 per_year:
@@ -25,11 +25,11 @@ per_year:
   datasets: 10
 - year: 2026
   models: 5
-  datasets: 4
+  datasets: 5
 per_language:
 - name: Amharic
   models: 26
-  datasets: 12
+  datasets: 13
 - name: Tigrinya
   models: 8
   datasets: 3
@@ -52,91 +52,6 @@ per_language:
   models: 1
   datasets: 0
 artifacts:
-- id: textdetox/bert-multilingual-toxicity-classifier
-  owner: textdetox
-  name: bert-multilingual-toxicity-classifier
-  kind: model
-  url: https://huggingface.co/textdetox/bert-multilingual-toxicity-classifier
-  task: text-classification
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - bert
-  - text-classification
-  - toxic
-  - en
-  - fr
-  - it
-  license: openrail++
-  size: null
-  downloads: 51543
-  likes: 6
-  created: '2025-03-20'
-  modified: '2025-12-08'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 14
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: masakhane/InjongoIntent
-  owner: masakhane
-  name: InjongoIntent
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/InjongoIntent
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  topics:
-  - injongoIntent
-  - injongo-intent
-  - injongointent
-  license: apache-2.0
-  size: 10K<n<100K
-  downloads: 5821
-  likes: 1
-  created: '2024-11-13'
-  modified: '2025-01-04'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 17
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: textdetox/twitter-xlmr-toxicity-classifier
-  owner: textdetox
-  name: twitter-xlmr-toxicity-classifier
-  kind: model
-  url: https://huggingface.co/textdetox/twitter-xlmr-toxicity-classifier
-  task: text-classification
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - xlm-roberta
-  - text-classification
-  - en
-  - fr
-  - it
-  - es
-  license: openrail++
-  size: null
-  downloads: 5791
-  likes: 0
-  created: '2025-03-20'
-  modified: '2025-03-25'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 14
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
 - id: masakhane/afrimgsm
   owner: masakhane
   name: afrimgsm
@@ -153,7 +68,7 @@ artifacts:
   - africanmgsm
   license: apache-2.0
   size: 1K<n<10K
-  downloads: 5018
+  downloads: 75089
   likes: 10
   created: '2024-04-26'
   modified: '2025-05-26'
@@ -183,7 +98,7 @@ artifacts:
   license:
   - afl-3.0
   size: 10K<n<100K
-  downloads: 4645
+  downloads: 3975
   likes: 20
   created: '2023-04-20'
   modified: '2025-12-03'
@@ -191,6 +106,33 @@ artifacts:
   owned: true
   breadth: multilingual
   language_count: 16
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: masakhane/afrimmlu
+  owner: masakhane
+  name: afrimmlu
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/afrimmlu
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  topics:
+  - afrimmlu
+  - afri-mmlu
+  - africanmmlu
+  license: apache-2.0
+  size: 10K<n<100K
+  downloads: 3588
+  likes: 14
+  created: '2024-04-26'
+  modified: '2025-04-15'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 18
   org: masakhane
   tier: related
   via_member: atnafu-lambebo-tonja
@@ -213,8 +155,8 @@ artifacts:
   - az
   license: apache-2.0
   size: null
-  downloads: 4235
-  likes: 32
+  downloads: 3449
+  likes: 34
   created: '2022-10-27'
   modified: '2023-09-26'
   arxiv: '2211.01786'
@@ -242,8 +184,8 @@ artifacts:
   - es
   license: openrail++
   size: null
-  downloads: 3612
-  likes: 14
+  downloads: 3100
+  likes: 15
   created: '2025-03-19'
   modified: '2026-10-16'
   arxiv: null
@@ -253,33 +195,30 @@ artifacts:
   org: textdetox
   tier: related
   via_member: seid-muhie-yimam
-- id: masakhane/afrimmlu
-  owner: masakhane
-  name: afrimmlu
+- id: israel/waxal-autolabled
+  owner: israel
+  name: waxal-autolabled
   kind: dataset
-  url: https://huggingface.co/datasets/masakhane/afrimmlu
+  url: https://huggingface.co/datasets/israel/waxal-autolabled
   task: null
   focus: data
   languages:
   - Amharic
   - Afaan Oromo
-  topics:
-  - afrimmlu
-  - afri-mmlu
-  - africanmmlu
-  license: apache-2.0
-  size: 10K<n<100K
-  downloads: 2888
-  likes: 12
-  created: '2024-04-26'
-  modified: '2025-04-15'
-  arxiv: null
+  - Tigrinya
+  topics: []
+  license: null
+  size: 100K<n<1M
+  downloads: 3069
+  likes: 0
+  created: '2026-03-30'
+  modified: '2026-04-09'
+  arxiv: '2603.23654'
   owned: true
-  breadth: multilingual
-  language_count: 18
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
+  breadth: focused
+  language_count: 3
+  tier: member
+  member: israel-abebe-azime
 - id: masakhane/afrixnli
   owner: masakhane
   name: afrixnli
@@ -296,7 +235,7 @@ artifacts:
   - africanxnli
   license: apache-2.0
   size: 10K<n<100K
-  downloads: 2878
+  downloads: 3019
   likes: 6
   created: '2024-04-26'
   modified: '2024-05-12'
@@ -319,8 +258,8 @@ artifacts:
   topics: []
   license: openrail++
   size: 10K<n<100K
-  downloads: 2063
-  likes: 38
+  downloads: 2464
+  likes: 40
   created: '2024-02-01'
   modified: '2025-03-21'
   arxiv: null
@@ -328,85 +267,6 @@ artifacts:
   breadth: multilingual
   language_count: 14
   org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: masakhane/afrisenti
-  owner: masakhane
-  name: afrisenti
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/afrisenti
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  - Tigrinya
-  topics:
-  - sentiment analysis, Twitter, tweets
-  - sentiment
-  license: cc-by-nc-sa-2.0
-  size: 100K<n<1M
-  downloads: 1820
-  likes: 2
-  created: '2024-09-17'
-  modified: '2024-09-18'
-  arxiv: '2302.08956'
-  owned: true
-  breadth: multilingual
-  language_count: 10
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: textdetox/xlmr-large-toxicity-classifier
-  owner: textdetox
-  name: xlmr-large-toxicity-classifier
-  kind: model
-  url: https://huggingface.co/textdetox/xlmr-large-toxicity-classifier
-  task: text-classification
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - xlm-roberta
-  - text-classification
-  - toxicity
-  - en
-  - ru
-  - uk
-  license: openrail++
-  size: null
-  downloads: 1626
-  likes: 17
-  created: '2024-02-02'
-  modified: '2025-03-20'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: SemRel/SemRel2024
-  owner: SemRel
-  name: SemRel2024
-  kind: dataset
-  url: https://huggingface.co/datasets/SemRel/SemRel2024
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: null
-  size: 10K<n<100K
-  downloads: 1570
-  likes: 2
-  created: '2024-03-29'
-  modified: '2024-04-01'
-  arxiv: '2402.08638'
-  owned: true
-  breadth: multilingual
-  language_count: 14
-  org: SemRel
   tier: related
   via_member: seid-muhie-yimam
 - id: bigscience/mt0-base
@@ -428,8 +288,8 @@ artifacts:
   - az
   license: apache-2.0
   size: null
-  downloads: 1353
-  likes: 32
+  downloads: 2325
+  likes: 33
   created: '2022-10-27'
   modified: '2023-09-26'
   arxiv: '2211.01786'
@@ -439,6 +299,192 @@ artifacts:
   org: bigscience
   tier: related
   via_member: israel-abebe-azime
+- id: textdetox/bert-multilingual-toxicity-classifier
+  owner: textdetox
+  name: bert-multilingual-toxicity-classifier
+  kind: model
+  url: https://huggingface.co/textdetox/bert-multilingual-toxicity-classifier
+  task: text-classification
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - bert
+  - text-classification
+  - toxic
+  - en
+  - fr
+  - it
+  license: openrail++
+  size: null
+  downloads: 2284
+  likes: 6
+  created: '2025-03-20'
+  modified: '2025-12-08'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 14
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: masakhane/InjongoIntent
+  owner: masakhane
+  name: InjongoIntent
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/InjongoIntent
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  topics:
+  - injongoIntent
+  - injongo-intent
+  - injongointent
+  license: apache-2.0
+  size: 10K<n<100K
+  downloads: 2030
+  likes: 1
+  created: '2024-11-13'
+  modified: '2025-01-04'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 17
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: textdetox/xlmr-large-toxicity-classifier
+  owner: textdetox
+  name: xlmr-large-toxicity-classifier
+  kind: model
+  url: https://huggingface.co/textdetox/xlmr-large-toxicity-classifier
+  task: text-classification
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - xlm-roberta
+  - text-classification
+  - toxicity
+  - en
+  - ru
+  - uk
+  license: openrail++
+  size: null
+  downloads: 1944
+  likes: 17
+  created: '2024-02-02'
+  modified: '2025-03-20'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: textdetox/multilingual_toxic_lexicon
+  owner: textdetox
+  name: multilingual_toxic_lexicon
+  kind: dataset
+  url: https://huggingface.co/datasets/textdetox/multilingual_toxic_lexicon
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - toxic
+  license: openrail++
+  size: 100K<n<1M
+  downloads: 1753
+  likes: 9
+  created: '2023-12-12'
+  modified: '2025-03-21'
+  arxiv: '2108.03070'
+  owned: true
+  breadth: multilingual
+  language_count: 14
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: israel/AfriGuard
+  owner: israel
+  name: AfriGuard
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AfriGuard
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  topics:
+  - safety
+  - llm-safety
+  - african-languages
+  - red-teaming
+  license: cc-by-4.0
+  size: 10K<n<100K
+  downloads: 1412
+  likes: 7
+  created: '2026-05-23'
+  modified: '2026-10-23'
+  arxiv: '2610.26474'
+  owned: true
+  breadth: multilingual
+  language_count: 10
+  tier: member
+  member: israel-abebe-azime
+- id: masakhane/afrisenti
+  owner: masakhane
+  name: afrisenti
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/afrisenti
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  - Tigrinya
+  topics:
+  - sentiment analysis, Twitter, tweets
+  - sentiment
+  license: cc-by-nc-sa-2.0
+  size: 100K<n<1M
+  downloads: 1374
+  likes: 3
+  created: '2024-09-17'
+  modified: '2024-09-18'
+  arxiv: '2302.08956'
+  owned: true
+  breadth: multilingual
+  language_count: 10
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: SemRel/SemRel2024
+  owner: SemRel
+  name: SemRel2024
+  kind: dataset
+  url: https://huggingface.co/datasets/SemRel/SemRel2024
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 1348
+  likes: 2
+  created: '2024-03-29'
+  modified: '2024-04-01'
+  arxiv: '2402.08638'
+  owned: true
+  breadth: multilingual
+  language_count: 14
+  org: SemRel
+  tier: related
+  via_member: seid-muhie-yimam
 - id: masakhane/uhura-arc-easy
   owner: masakhane
   name: uhura-arc-easy
@@ -454,7 +500,7 @@ artifacts:
   - arc
   license: mit
   size: 1K<n<10K
-  downloads: 1301
+  downloads: 1178
   likes: 1
   created: '2024-08-26'
   modified: '2024-12-03'
@@ -465,177 +511,35 @@ artifacts:
   org: masakhane
   tier: related
   via_member: atnafu-lambebo-tonja
-- id: textdetox/multilingual_toxic_lexicon
+- id: textdetox/twitter-xlmr-toxicity-classifier
   owner: textdetox
-  name: multilingual_toxic_lexicon
-  kind: dataset
-  url: https://huggingface.co/datasets/textdetox/multilingual_toxic_lexicon
-  task: null
-  focus: data
+  name: twitter-xlmr-toxicity-classifier
+  kind: model
+  url: https://huggingface.co/textdetox/twitter-xlmr-toxicity-classifier
+  task: text-classification
+  focus: applications
   languages:
   - Amharic
   topics:
-  - toxic
+  - xlm-roberta
+  - text-classification
+  - en
+  - fr
+  - it
+  - es
   license: openrail++
-  size: 100K<n<1M
-  downloads: 1145
-  likes: 9
-  created: '2023-12-12'
-  modified: '2025-03-21'
-  arxiv: '2108.03070'
-  owned: true
-  breadth: multilingual
-  language_count: 14
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: textdetox/multilingual_paradetox
-  owner: textdetox
-  name: multilingual_paradetox
-  kind: dataset
-  url: https://huggingface.co/datasets/textdetox/multilingual_paradetox
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics:
-  - toxic
-  license: openrail++
-  size: 1K<n<10K
-  downloads: 724
-  likes: 12
-  created: '2024-02-01'
-  modified: '2025-12-08'
-  arxiv: '2412.11691'
-  owned: true
-  breadth: multilingual
-  language_count: 14
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: israel/waxal-autolabled
-  owner: israel
-  name: waxal-autolabled
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/waxal-autolabled
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  - Tigrinya
-  topics: []
-  license: null
-  size: 100K<n<1M
-  downloads: 705
+  size: null
+  downloads: 1172
   likes: 0
-  created: '2026-03-30'
-  modified: '2026-04-09'
-  arxiv: '2603.23654'
-  owned: true
-  breadth: focused
-  language_count: 3
-  tier: member
-  member: israel-abebe-azime
-- id: masakhane/mafand
-  owner: masakhane
-  name: mafand
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/mafand
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics:
-  - news, mafand, masakhane
-  license:
-  - cc-by-nc-4.0
-  size: 1K<n<10K
-  downloads: 700
-  likes: 18
-  created: '2022-08-22'
-  modified: '2023-09-11'
+  created: '2025-03-20'
+  modified: '2025-03-25'
   arxiv: null
   owned: true
   breadth: multilingual
-  language_count: 22
-  org: masakhane
+  language_count: 14
+  org: textdetox
   tier: related
-  via_member: atnafu-lambebo-tonja
-- id: masakhane/uhura-truthfulqa
-  owner: masakhane
-  name: uhura-truthfulqa
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/uhura-truthfulqa
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics:
-  - uhura
-  - truthfulqa
-  license: mit
-  size: 10K<n<100K
-  downloads: 613
-  likes: 2
-  created: '2024-08-27'
-  modified: '2024-12-03'
-  arxiv: '2109.07958'
-  owned: true
-  breadth: multilingual
-  language_count: 7
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: masakhane/masakhaner
-  owner: masakhane
-  name: masakhaner
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/masakhaner
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license:
-  - unknown
-  size: 10K<n<100K
-  downloads: 573
-  likes: 11
-  created: '2022-03-02'
-  modified: '2024-01-18'
-  arxiv: '2103.11811'
-  owned: true
-  breadth: multilingual
-  language_count: 10
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: masakhane/AfriDocMT
-  owner: masakhane
-  name: AfriDocMT
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/AfriDocMT
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics:
-  - health
-  - IT
-  license: null
-  size: 10K<n<100K
-  downloads: 566
-  likes: 9
-  created: '2024-07-07'
-  modified: '2025-10-14'
-  arxiv: '2501.06374'
-  owned: true
-  breadth: multilingual
-  language_count: 6
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
+  via_member: seid-muhie-yimam
 - id: bigscience/mt0-xl
   owner: bigscience
   name: mt0-xl
@@ -655,8 +559,8 @@ artifacts:
   - be
   license: apache-2.0
   size: null
-  downloads: 549
-  likes: 32
+  downloads: 1123
+  likes: 33
   created: '2022-10-27'
   modified: '2024-03-17'
   arxiv: '2211.01786'
@@ -666,31 +570,55 @@ artifacts:
   org: bigscience
   tier: related
   via_member: israel-abebe-azime
-- id: israel/AfriGuard
-  owner: israel
-  name: AfriGuard
+- id: Atnafu/Afri-MCQA
+  owner: Atnafu
+  name: Afri-MCQA
   kind: dataset
-  url: https://huggingface.co/datasets/israel/AfriGuard
+  url: https://huggingface.co/datasets/Atnafu/Afri-MCQA
   task: null
   focus: data
   languages:
   - Amharic
   - Afaan Oromo
+  - Somali
+  - Tigrinya
   topics:
-  - safety
-  - llm-safety
+  - multimodal
   - african-languages
-  - red-teaming
-  license: cc-by-4.0
+  - vqa
+  - low-resource languages
+  - multilingual
+  license: cc-by-nc-4.0
   size: 10K<n<100K
-  downloads: 463
-  likes: 0
-  created: '2026-05-23'
-  modified: '2026-10-23'
-  arxiv: '2610.26474'
+  downloads: 977
+  likes: 19
+  created: '2026-01-12'
+  modified: '2026-07-14'
+  arxiv: '2601.05699'
   owned: true
   breadth: multilingual
-  language_count: 10
+  language_count: 18
+  tier: member
+  member: atnafu-lambebo-tonja
+- id: israel/amharic-speech-expanded
+  owner: israel
+  name: amharic-speech-expanded
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/amharic-speech-expanded
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 898
+  likes: 0
+  created: '2026-07-05'
+  modified: '2026-07-05'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
   tier: member
   member: israel-abebe-azime
 - id: bigscience/mt0-large
@@ -712,7 +640,7 @@ artifacts:
   - az
   license: apache-2.0
   size: null
-  downloads: 446
+  downloads: 851
   likes: 49
   created: '2022-10-27'
   modified: '2023-09-26'
@@ -723,30 +651,81 @@ artifacts:
   org: bigscience
   tier: related
   via_member: israel-abebe-azime
-- id: uhhlt/amharichatespeechranlp
-  owner: uhhlt
-  name: amharichatespeechranlp
+- id: masakhane/uhura-truthfulqa
+  owner: masakhane
+  name: uhura-truthfulqa
   kind: dataset
-  url: https://huggingface.co/datasets/uhhlt/amharichatespeechranlp
+  url: https://huggingface.co/datasets/masakhane/uhura-truthfulqa
   task: null
   focus: data
   languages:
   - Amharic
-  topics: []
-  license: null
+  topics:
+  - uhura
+  - truthfulqa
+  license: mit
   size: 10K<n<100K
-  downloads: 382
-  likes: 1
-  created: '2023-09-22'
-  modified: '2024-04-17'
+  downloads: 842
+  likes: 2
+  created: '2024-08-27'
+  modified: '2024-12-03'
+  arxiv: '2109.07958'
+  owned: true
+  breadth: multilingual
+  language_count: 7
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: masakhane/mafand
+  owner: masakhane
+  name: mafand
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/mafand
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - news, mafand, masakhane
+  license:
+  - cc-by-nc-4.0
+  size: 1K<n<10K
+  downloads: 811
+  likes: 21
+  created: '2022-08-22'
+  modified: '2023-09-11'
   arxiv: null
   owned: true
-  breadth: focused
-  language_count: 2
-  org: uhhlt
-  team: uhhlt
-  tier: ethionlp
-  member: seid-muhie-yimam
+  breadth: multilingual
+  language_count: 22
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: masakhane/AfriDocMT
+  owner: masakhane
+  name: AfriDocMT
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/AfriDocMT
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - health
+  - IT
+  license: null
+  size: 10K<n<100K
+  downloads: 597
+  likes: 9
+  created: '2024-07-07'
+  modified: '2025-10-14'
+  arxiv: '2501.06374'
+  owned: true
+  breadth: multilingual
+  language_count: 6
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
 - id: masakhane/ntrex_african
   owner: masakhane
   name: ntrex_african
@@ -763,7 +742,7 @@ artifacts:
   license:
   - cc-by-sa-4.0
   size: 10K<n<100K
-  downloads: 370
+  downloads: 568
   likes: 5
   created: '2024-12-18'
   modified: '2024-12-18'
@@ -774,11 +753,186 @@ artifacts:
   org: masakhane
   tier: related
   via_member: atnafu-lambebo-tonja
-- id: Atnafu/Afri-MCQA
-  owner: Atnafu
-  name: Afri-MCQA
+- id: textdetox/multilingual_paradetox
+  owner: textdetox
+  name: multilingual_paradetox
   kind: dataset
-  url: https://huggingface.co/datasets/Atnafu/Afri-MCQA
+  url: https://huggingface.co/datasets/textdetox/multilingual_paradetox
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - toxic
+  license: openrail++
+  size: 1K<n<10K
+  downloads: 539
+  likes: 14
+  created: '2024-02-01'
+  modified: '2025-12-08'
+  arxiv: '2412.11691'
+  owned: true
+  breadth: multilingual
+  language_count: 14
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: masakhane/masakhaner-x
+  owner: masakhane
+  name: masakhaner-x
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/masakhaner-x
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license:
+  - unknown
+  size: 10K<n<100K
+  downloads: 532
+  likes: 1
+  created: '2024-11-15'
+  modified: '2024-11-21'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 20
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: israel/HANC_dataset
+  owner: israel
+  name: HANC_dataset
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/HANC_dataset
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 514
+  likes: 0
+  created: '2026-11-28'
+  modified: '2026-11-28'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 1
+  tier: member
+  member: israel-abebe-azime
+- id: masakhane/african-ultrachat
+  owner: masakhane
+  name: african-ultrachat
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/african-ultrachat
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Somali
+  topics: []
+  license: mit
+  size: 10K<n<100K
+  downloads: 491
+  likes: 5
+  created: '2024-04-04'
+  modified: '2024-04-04'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 11
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: masakhane/masakhaner
+  owner: masakhane
+  name: masakhaner
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/masakhaner
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license:
+  - unknown
+  size: 10K<n<100K
+  downloads: 446
+  likes: 11
+  created: '2022-03-02'
+  modified: '2024-01-18'
+  arxiv: '2103.11811'
+  owned: true
+  breadth: multilingual
+  language_count: 10
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: textdetox/glot500-toxicity-classifier
+  owner: textdetox
+  name: glot500-toxicity-classifier
+  kind: model
+  url: https://huggingface.co/textdetox/glot500-toxicity-classifier
+  task: text-classification
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - xlm-roberta
+  - text-classification
+  - toxic
+  - en
+  - fr
+  - it
+  license: openrail++
+  size: null
+  downloads: 440
+  likes: 1
+  created: '2025-03-19'
+  modified: '2025-03-25'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 14
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: masakhane/afriscience_mt
+  owner: masakhane
+  name: afriscience_mt
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/afriscience_mt
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - machine-translation
+  - african-languages
+  - scientific-translation
+  - low-resource
+  - parallel-corpus
+  license: apache-2.0
+  size: 1M<n<10M
+  downloads: 437
+  likes: 1
+  created: '2026-06-09'
+  modified: '2026-06-09'
+  arxiv: '2605.29741'
+  owned: true
+  breadth: multilingual
+  language_count: 7
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: Tadesse/AfriHate-Annotators
+  owner: Tadesse
+  name: AfriHate-Annotators
+  kind: dataset
+  url: https://huggingface.co/datasets/Tadesse/AfriHate-Annotators
   task: null
   focus: data
   languages:
@@ -787,122 +941,129 @@ artifacts:
   - Somali
   - Tigrinya
   topics:
-  - multimodal
   - african-languages
-  - vqa
-  - low-resource languages
-  - multilingual
-  license: cc-by-nc-4.0
+  - low-resource
+  - annotator-disagreement
+  - perspectivism
+  - subjective-nlp
+  - hate-speech
+  license: cc-by-4.0
   size: 10K<n<100K
-  downloads: 354
-  likes: 19
-  created: '2026-01-12'
-  modified: '2026-07-14'
-  arxiv: '2601.05699'
-  owned: true
-  breadth: multilingual
-  language_count: 18
-  tier: member
-  member: atnafu-lambebo-tonja
-- id: EthioNLP/EthioHate
-  owner: EthioNLP
-  name: EthioHate
-  kind: dataset
-  url: https://huggingface.co/datasets/EthioNLP/EthioHate
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: mit
-  size: 10K<n<100K
-  downloads: 302
-  likes: 1
-  created: '2024-03-13'
-  modified: '2024-03-13'
+  downloads: 412
+  likes: 0
+  created: '2026-11-27'
+  modified: '2026-11-27'
   arxiv: null
   owned: true
-  breadth: focused
-  language_count: 0
-  team: ethionlp
-  tier: ethionlp
-- id: Tadesse/COMET_score
+  breadth: multilingual
+  language_count: 12
+  tier: member
+  member: tadesse-destaw-belay
+- id: Tadesse/AfroXLMR-Social
   owner: Tadesse
-  name: COMET_score
+  name: AfroXLMR-Social
+  kind: model
+  url: https://huggingface.co/Tadesse/AfroXLMR-Social
+  task: fill-mask
+  focus: models
+  languages:
+  - Amharic
+  - Somali
+  - Tigrinya
+  - Afaan Oromo
+  topics:
+  - xlm-roberta
+  - fill-mask
+  - generated_from_trainer
+  - sw
+  - zu
+  - ha
+  license: mit
+  size: null
+  downloads: 398
+  likes: 1
+  created: '2025-03-09'
+  modified: '2026-09-18'
+  arxiv: '2503.18247'
+  owned: true
+  breadth: multilingual
+  language_count: 11
+  tier: member
+  member: tadesse-destaw-belay
+- id: afrihate/afrihate
+  owner: afrihate
+  name: afrihate
   kind: dataset
-  url: https://huggingface.co/datasets/Tadesse/COMET_score
+  url: https://huggingface.co/datasets/afrihate/afrihate
   task: null
   focus: data
   languages:
   - Amharic
   - Afaan Oromo
+  - Somali
+  - Tigrinya
   topics:
-  - comet
-  - translation-quality
-  - multilingual
-  - gsm8k
-  - african-languages
-  license: mit
-  size: 100K<n<1M
-  downloads: 273
-  likes: 0
-  created: '2025-07-07'
-  modified: '2025-07-09'
+  - afrihate
+  - afri-hate
+  license: apache-2.0
+  size: 10K<n<100K
+  downloads: 392
+  likes: 18
+  created: '2024-09-13'
+  modified: '2025-06-09'
   arxiv: null
   owned: true
   breadth: multilingual
-  language_count: 18
-  tier: member
-  member: tadesse-destaw-belay
-- id: textdetox/xlmr-base-toxicity-classifier
-  owner: textdetox
-  name: xlmr-base-toxicity-classifier
-  kind: model
-  url: https://huggingface.co/textdetox/xlmr-base-toxicity-classifier
-  task: text-classification
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - xlm-roberta
-  - text-classification
-  - en
-  - ru
-  - uk
-  - es
-  license: openrail++
-  size: null
-  downloads: 262
-  likes: 2
-  created: '2024-02-02'
-  modified: '2024-10-14'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: israel/amharic-speech-expanded
+  language_count: 15
+  org: afrihate
+  team: afrihate
+  tier: ethionlp
+  member: seid-muhie-yimam
+- id: israel/Amharic-News-Text-classification-Dataset
   owner: israel
-  name: amharic-speech-expanded
+  name: Amharic-News-Text-classification-Dataset
   kind: dataset
-  url: https://huggingface.co/datasets/israel/amharic-speech-expanded
+  url: https://huggingface.co/datasets/israel/Amharic-News-Text-classification-Dataset
   task: null
   focus: data
   languages: []
   topics: []
-  license: null
+  license: cc-by-4.0
   size: 10K<n<100K
-  downloads: 249
-  likes: 0
-  created: '2026-07-05'
-  modified: '2026-07-05'
-  arxiv: null
+  downloads: 363
+  likes: 2
+  created: '2022-04-06'
+  modified: '2022-04-06'
+  arxiv: '2103.05639'
   owned: true
   breadth: focused
   language_count: 0
   tier: member
   member: israel-abebe-azime
+- id: uhhlt/amharichatespeechranlp
+  owner: uhhlt
+  name: amharichatespeechranlp
+  kind: dataset
+  url: https://huggingface.co/datasets/uhhlt/amharichatespeechranlp
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 356
+  likes: 1
+  created: '2023-09-22'
+  modified: '2024-04-17'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  org: uhhlt
+  team: uhhlt
+  tier: ethionlp
+  member: seid-muhie-yimam
 - id: bigscience/mt0-xxl
   owner: bigscience
   name: mt0-xxl
@@ -922,8 +1083,8 @@ artifacts:
   - be
   license: apache-2.0
   size: null
-  downloads: 239
-  likes: 61
+  downloads: 333
+  likes: 62
   created: '2022-10-19'
   modified: '2024-06-07'
   arxiv: '2211.01786'
@@ -951,7 +1112,7 @@ artifacts:
   - metrics-shared-task
   license: cc-by-4.0
   size: 1K<n<10K
-  downloads: 239
+  downloads: 313
   likes: 1
   created: '2026-01-06'
   modified: '2026-01-06'
@@ -962,28 +1123,51 @@ artifacts:
   org: masakhane
   tier: related
   via_member: atnafu-lambebo-tonja
-- id: Henok/amharic-qa
-  owner: Henok
-  name: amharic-qa
+- id: dagn/expanded-amharic-news-dataset
+  owner: dagn
+  name: expanded-amharic-news-dataset
   kind: dataset
-  url: https://huggingface.co/datasets/Henok/amharic-qa
+  url: https://huggingface.co/datasets/dagn/expanded-amharic-news-dataset
   task: null
   focus: data
   languages:
   - Amharic
   topics: []
   license: mit
-  size: 1K<n<10K
-  downloads: 237
-  likes: 3
-  created: '2023-10-23'
-  modified: '2023-12-20'
-  arxiv: '2303.03290'
+  size: 100K<n<1M
+  downloads: 294
+  likes: 0
+  created: '2025-12-13'
+  modified: '2025-12-21'
+  arxiv: '2103.05639'
   owned: true
   breadth: focused
   language_count: 1
-  tier: member
-  member: henok-biadglign-ademtew
+  tier: related
+  via_member: dagnachew-mekonnen
+- id: textdetox/multilingual_toxicity_explained
+  owner: textdetox
+  name: multilingual_toxicity_explained
+  kind: dataset
+  url: https://huggingface.co/datasets/textdetox/multilingual_toxicity_explained
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: openrail++
+  size: 1K<n<10K
+  downloads: 287
+  likes: 1
+  created: '2025-02-04'
+  modified: '2025-02-04'
+  arxiv: '2412.11691'
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
 - id: EthioNLP/Amharic-llama-base-model
   owner: EthioNLP
   name: Amharic-llama-base-model
@@ -999,7 +1183,7 @@ artifacts:
   - endpoints_compatible
   license: null
   size: null
-  downloads: 216
+  downloads: 272
   likes: 0
   created: '2024-01-26'
   modified: '2024-01-26'
@@ -1009,6 +1193,82 @@ artifacts:
   language_count: 0
   team: ethionlp
   tier: ethionlp
+- id: Tadesse/COMET_score
+  owner: Tadesse
+  name: COMET_score
+  kind: dataset
+  url: https://huggingface.co/datasets/Tadesse/COMET_score
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  topics:
+  - comet
+  - translation-quality
+  - multilingual
+  - gsm8k
+  - african-languages
+  license: mit
+  size: 100K<n<1M
+  downloads: 262
+  likes: 0
+  created: '2025-07-07'
+  modified: '2025-07-09'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 18
+  tier: member
+  member: tadesse-destaw-belay
+- id: masakhane/afrimgsm-translate-test
+  owner: masakhane
+  name: afrimgsm-translate-test
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/afrimgsm-translate-test
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  topics:
+  - afrimgsm-tt
+  - afrimgsm-translated
+  - afrimgsm-translate-test
+  license: apache-2.0
+  size: 1K<n<10K
+  downloads: 261
+  likes: 1
+  created: '2024-05-10'
+  modified: '2024-05-21'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 17
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: israel/AmharicMaternalHealth
+  owner: israel
+  name: AmharicMaternalHealth
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicMaternalHealth
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: n<1K
+  downloads: 259
+  likes: 0
+  created: '2025-12-08'
+  modified: '2026-03-28'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
 - id: masakhane/afroxlmr-large-ner-masakhaner-1.0_2.0
   owner: masakhane
   name: afroxlmr-large-ner-masakhaner-1.0_2.0
@@ -1027,146 +1287,14 @@ artifacts:
   - fon
   license: afl-3.0
   size: null
-  downloads: 205
-  likes: 11
+  downloads: 250
+  likes: 12
   created: '2022-12-15'
   modified: '2023-06-25'
   arxiv: '2103.11811'
   owned: true
   breadth: multilingual
   language_count: 21
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: Tadesse/AfroXLMR-Social
-  owner: Tadesse
-  name: AfroXLMR-Social
-  kind: model
-  url: https://huggingface.co/Tadesse/AfroXLMR-Social
-  task: fill-mask
-  focus: models
-  languages:
-  - Amharic
-  - Somali
-  - Tigrinya
-  - Afaan Oromo
-  topics:
-  - xlm-roberta
-  - fill-mask
-  - generated_from_trainer
-  - sw
-  - zu
-  - ha
-  license: mit
-  size: null
-  downloads: 185
-  likes: 1
-  created: '2025-03-09'
-  modified: '2026-09-18'
-  arxiv: '2503.18247'
-  owned: true
-  breadth: multilingual
-  language_count: 11
-  tier: member
-  member: tadesse-destaw-belay
-- id: textdetox/multilingual_toxic_spans
-  owner: textdetox
-  name: multilingual_toxic_spans
-  kind: dataset
-  url: https://huggingface.co/datasets/textdetox/multilingual_toxic_spans
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: openrail++
-  size: 1K<n<10K
-  downloads: 182
-  likes: 3
-  created: '2025-02-04'
-  modified: '2025-02-04'
-  arxiv: '2412.11691'
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: afrihate/afrihate
-  owner: afrihate
-  name: afrihate
-  kind: dataset
-  url: https://huggingface.co/datasets/afrihate/afrihate
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  - Somali
-  - Tigrinya
-  topics:
-  - afrihate
-  - afri-hate
-  license: apache-2.0
-  size: 10K<n<100K
-  downloads: 178
-  likes: 11
-  created: '2024-09-13'
-  modified: '2025-06-09'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 15
-  org: afrihate
-  team: afrihate
-  tier: ethionlp
-  member: seid-muhie-yimam
-- id: israel/Amharic-News-Text-classification-Dataset
-  owner: israel
-  name: Amharic-News-Text-classification-Dataset
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/Amharic-News-Text-classification-Dataset
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: cc-by-4.0
-  size: 10K<n<100K
-  downloads: 177
-  likes: 1
-  created: '2022-04-06'
-  modified: '2022-04-06'
-  arxiv: '2103.05639'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: masakhane/afriscience_mt
-  owner: masakhane
-  name: afriscience_mt
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/afriscience_mt
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics:
-  - machine-translation
-  - african-languages
-  - scientific-translation
-  - low-resource
-  - parallel-corpus
-  license: apache-2.0
-  size: 1M<n<10M
-  downloads: 174
-  likes: 1
-  created: '2026-06-09'
-  modified: '2026-06-09'
-  arxiv: '2605.29741'
-  owned: true
-  breadth: multilingual
-  language_count: 7
   org: masakhane
   tier: related
   via_member: atnafu-lambebo-tonja
@@ -1189,219 +1317,10 @@ artifacts:
   - be
   license: apache-2.0
   size: null
-  downloads: 171
-  likes: 51
+  downloads: 211
+  likes: 52
   created: '2022-10-27'
   modified: '2024-06-07'
-  arxiv: '2211.01786'
-  owned: true
-  breadth: multilingual
-  language_count: 99
-  org: bigscience
-  tier: related
-  via_member: israel-abebe-azime
-- id: textdetox/multilingual_toxicity_explained
-  owner: textdetox
-  name: multilingual_toxicity_explained
-  kind: dataset
-  url: https://huggingface.co/datasets/textdetox/multilingual_toxicity_explained
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: openrail++
-  size: 1K<n<10K
-  downloads: 159
-  likes: 1
-  created: '2025-02-04'
-  modified: '2025-02-04'
-  arxiv: '2412.11691'
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: masakhane/african-translated-alpaca
-  owner: masakhane
-  name: african-translated-alpaca
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/african-translated-alpaca
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: cc-by-nc-4.0
-  size: 1M<n<10M
-  downloads: 148
-  likes: 1
-  created: '2024-04-10'
-  modified: '2024-04-10'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 6
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: masakhane/masakhaner-x
-  owner: masakhane
-  name: masakhaner-x
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/masakhaner-x
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license:
-  - unknown
-  size: 10K<n<100K
-  downloads: 147
-  likes: 1
-  created: '2024-11-15'
-  modified: '2024-11-21'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 20
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: masakhane/african-ultrachat
-  owner: masakhane
-  name: african-ultrachat
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/african-ultrachat
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Somali
-  topics: []
-  license: mit
-  size: 10K<n<100K
-  downloads: 133
-  likes: 5
-  created: '2024-04-04'
-  modified: '2024-04-04'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 11
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: Tadesse/EthioEmo
-  owner: Tadesse
-  name: EthioEmo
-  kind: dataset
-  url: https://huggingface.co/datasets/Tadesse/EthioEmo
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Somali
-  - Tigrinya
-  topics:
-  - ethiopia
-  - amharic
-  - emotion
-  - oromo
-  - tigrenya
-  license: mit
-  size: 10K<n<100K
-  downloads: 117
-  likes: 3
-  created: '2024-04-24'
-  modified: '2025-11-06'
-  arxiv: '2412.17837'
-  owned: true
-  breadth: focused
-  language_count: 4
-  tier: member
-  member: tadesse-destaw-belay
-- id: israel/LLAMA-Walia-II
-  owner: israel
-  name: LLAMA-Walia-II
-  kind: model
-  url: https://huggingface.co/israel/LLAMA-Walia-II
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - llama
-  - text-generation
-  - en
-  - text-generation-inference
-  - endpoints_compatible
-  license: apache-2.0
-  size: null
-  downloads: 115
-  likes: 1
-  created: '2024-04-24'
-  modified: '2025-05-30'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  tier: member
-  member: israel-abebe-azime
-- id: textdetox/glot500-toxicity-classifier
-  owner: textdetox
-  name: glot500-toxicity-classifier
-  kind: model
-  url: https://huggingface.co/textdetox/glot500-toxicity-classifier
-  task: text-classification
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - xlm-roberta
-  - text-classification
-  - toxic
-  - en
-  - fr
-  - it
-  license: openrail++
-  size: null
-  downloads: 112
-  likes: 1
-  created: '2025-03-19'
-  modified: '2025-03-25'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 14
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: bigscience/mt0-xxl-p3
-  owner: bigscience
-  name: mt0-xxl-p3
-  kind: model
-  url: https://huggingface.co/bigscience/mt0-xxl-p3
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  - Somali
-  topics:
-  - mt5
-  - text2text-generation
-  - af
-  - ar
-  - az
-  - be
-  license: apache-2.0
-  size: null
-  downloads: 110
-  likes: 2
-  created: '2022-10-28'
-  modified: '2025-05-02'
   arxiv: '2211.01786'
   owned: true
   breadth: multilingual
@@ -1425,7 +1344,7 @@ artifacts:
   - afrimmlu-translate-test
   license: apache-2.0
   size: 1K<n<10K
-  downloads: 104
+  downloads: 208
   likes: 2
   created: '2024-05-10'
   modified: '2024-05-11'
@@ -1436,59 +1355,208 @@ artifacts:
   org: masakhane
   tier: related
   via_member: atnafu-lambebo-tonja
-- id: uhhlt/am-roberta
-  owner: uhhlt
-  name: am-roberta
-  kind: model
-  url: https://huggingface.co/uhhlt/am-roberta
-  task: fill-mask
-  focus: models
+- id: textdetox/multilingual_toxic_spans
+  owner: textdetox
+  name: multilingual_toxic_spans
+  kind: dataset
+  url: https://huggingface.co/datasets/textdetox/multilingual_toxic_spans
+  task: null
+  focus: data
   languages:
   - Amharic
-  topics:
-  - roberta
-  - fill-mask
+  topics: []
+  license: openrail++
+  size: 1K<n<10K
+  downloads: 202
+  likes: 3
+  created: '2025-02-04'
+  modified: '2025-02-04'
+  arxiv: '2412.11691'
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: EthioNLP/Amharic_Instruction_dataset
+  owner: EthioNLP
+  name: Amharic_Instruction_dataset
+  kind: dataset
+  url: https://huggingface.co/datasets/EthioNLP/Amharic_Instruction_dataset
+  task: null
+  focus: data
+  languages:
   - Amharic
-  - Semetic language
-  - endpoints_compatible
-  license: mit
-  size: null
-  downloads: 99
-  likes: 7
-  created: '2022-03-02'
-  modified: '2023-09-27'
-  arxiv: null
+  topics: []
+  license: null
+  size: 100K<n<1M
+  downloads: 196
+  likes: 8
+  created: '2024-03-13'
+  modified: '2025-05-30'
+  arxiv: '2402.08015'
   owned: true
   breadth: focused
   language_count: 1
-  org: uhhlt
-  team: uhhlt
+  team: ethionlp
   tier: ethionlp
-  member: seid-muhie-yimam
-- id: masakhane/afrimgsm-translate-test
-  owner: masakhane
-  name: afrimgsm-translate-test
+- id: bigscience/mt0-xxl-p3
+  owner: bigscience
+  name: mt0-xxl-p3
+  kind: model
+  url: https://huggingface.co/bigscience/mt0-xxl-p3
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  - Somali
+  topics:
+  - mt5
+  - text2text-generation
+  - af
+  - ar
+  - az
+  - be
+  license: apache-2.0
+  size: null
+  downloads: 188
+  likes: 3
+  created: '2022-10-28'
+  modified: '2025-05-02'
+  arxiv: '2211.01786'
+  owned: true
+  breadth: multilingual
+  language_count: 99
+  org: bigscience
+  tier: related
+  via_member: israel-abebe-azime
+- id: Tadesse/AfriSent-Annotators
+  owner: Tadesse
+  name: AfriSent-Annotators
   kind: dataset
-  url: https://huggingface.co/datasets/masakhane/afrimgsm-translate-test
+  url: https://huggingface.co/datasets/Tadesse/AfriSent-Annotators
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  - Tigrinya
+  topics:
+  - african-languages
+  - low-resource
+  - annotator-disagreement
+  - perspectivism
+  - subjective-nlp
+  - sentiment
+  license: cc-by-4.0
+  size: 100K<n<1M
+  downloads: 180
+  likes: 0
+  created: '2026-11-27'
+  modified: '2026-11-27'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 12
+  tier: member
+  member: tadesse-destaw-belay
+- id: masakhane/afrixnli-translate-test
+  owner: masakhane
+  name: afrixnli-translate-test
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/afrixnli-translate-test
   task: null
   focus: data
   languages:
   - Amharic
   - Afaan Oromo
   topics:
-  - afrimgsm-tt
-  - afrimgsm-translated
-  - afrimgsm-translate-test
+  - afrixnli-tt
+  - afrixnli-translated
+  - afrixnli-translate-test
   license: apache-2.0
-  size: 1K<n<10K
-  downloads: 99
-  likes: 1
+  size: 10K<n<100K
+  downloads: 178
+  likes: 0
   created: '2024-05-10'
-  modified: '2024-05-21'
+  modified: '2024-05-14'
   arxiv: null
   owned: true
   breadth: multilingual
   language_count: 17
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: Tadesse/PsyCoT-Explainable
+  owner: Tadesse
+  name: PsyCoT-Explainable
+  kind: dataset
+  url: https://huggingface.co/datasets/Tadesse/PsyCoT-Explainable
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - emotion
+  - emotion-intensity
+  - mental-health
+  - multilingual
+  - chain-of-thought
+  - explainability
+  license: cc-by-4.0
+  size: 10K<n<100K
+  downloads: 176
+  likes: 1
+  created: '2026-12-16'
+  modified: '2026-12-16'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 11
+  tier: member
+  member: tadesse-destaw-belay
+- id: Henok/amharic-qa
+  owner: Henok
+  name: amharic-qa
+  kind: dataset
+  url: https://huggingface.co/datasets/Henok/amharic-qa
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: mit
+  size: 1K<n<10K
+  downloads: 168
+  likes: 3
+  created: '2023-10-23'
+  modified: '2023-12-20'
+  arxiv: '2303.03290'
+  owned: true
+  breadth: focused
+  language_count: 1
+  tier: member
+  member: henok-biadglign-ademtew
+- id: masakhane/african-translated-alpaca
+  owner: masakhane
+  name: african-translated-alpaca
+  kind: dataset
+  url: https://huggingface.co/datasets/masakhane/african-translated-alpaca
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: cc-by-nc-4.0
+  size: 1M<n<10M
+  downloads: 163
+  likes: 1
+  created: '2024-04-10'
+  modified: '2024-04-10'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 6
   org: masakhane
   tier: related
   via_member: atnafu-lambebo-tonja
@@ -1511,7 +1579,7 @@ artifacts:
   - tigrenya
   license: mit
   size: 10K<n<100K
-  downloads: 97
+  downloads: 162
   likes: 0
   created: '2025-11-06'
   modified: '2025-11-06'
@@ -1521,20 +1589,72 @@ artifacts:
   language_count: 4
   tier: member
   member: tadesse-destaw-belay
-- id: EthioNLP/EthioSenti
-  owner: EthioNLP
-  name: EthioSenti
+- id: Tadesse/AfriEmo-Annotators
+  owner: Tadesse
+  name: AfriEmo-Annotators
   kind: dataset
-  url: https://huggingface.co/datasets/EthioNLP/EthioSenti
+  url: https://huggingface.co/datasets/Tadesse/AfriEmo-Annotators
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  - Somali
+  - Tigrinya
+  topics:
+  - african-languages
+  - low-resource
+  - annotator-disagreement
+  - perspectivism
+  - subjective-nlp
+  - emotion
+  license: cc-by-4.0
+  size: 10K<n<100K
+  downloads: 161
+  likes: 0
+  created: '2026-11-27'
+  modified: '2026-11-27'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 15
+  tier: member
+  member: tadesse-destaw-belay
+- id: israel/AmharicStoryQA
+  owner: israel
+  name: AmharicStoryQA
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicStoryQA
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: cc-by-4.0
+  size: 1K<n<10K
+  downloads: 158
+  likes: 2
+  created: '2025-10-10'
+  modified: '2025-10-10'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: EthioNLP/EthioHate
+  owner: EthioNLP
+  name: EthioHate
+  kind: dataset
+  url: https://huggingface.co/datasets/EthioNLP/EthioHate
   task: null
   focus: data
   languages: []
   topics: []
   license: mit
   size: 10K<n<100K
-  downloads: 96
-  likes: 0
-  created: '2024-03-11'
+  downloads: 156
+  likes: 1
+  created: '2024-03-13'
   modified: '2024-03-13'
   arxiv: null
   owned: true
@@ -1542,47 +1662,61 @@ artifacts:
   language_count: 0
   team: ethionlp
   tier: ethionlp
-- id: EthioNLP/Amharic_Instruction_dataset
-  owner: EthioNLP
-  name: Amharic_Instruction_dataset
+- id: Tadesse/EthioEmo
+  owner: Tadesse
+  name: EthioEmo
   kind: dataset
-  url: https://huggingface.co/datasets/EthioNLP/Amharic_Instruction_dataset
+  url: https://huggingface.co/datasets/Tadesse/EthioEmo
   task: null
   focus: data
   languages:
   - Amharic
-  topics: []
-  license: null
-  size: 100K<n<1M
-  downloads: 90
-  likes: 5
-  created: '2024-03-13'
-  modified: '2025-05-30'
-  arxiv: '2402.08015'
+  - Somali
+  - Tigrinya
+  topics:
+  - ethiopia
+  - amharic
+  - emotion
+  - oromo
+  - tigrenya
+  license: mit
+  size: 10K<n<100K
+  downloads: 135
+  likes: 3
+  created: '2024-04-24'
+  modified: '2025-11-06'
+  arxiv: '2412.17837'
   owned: true
   breadth: focused
-  language_count: 1
-  team: ethionlp
-  tier: ethionlp
-- id: israel/AmharicQA
+  language_count: 4
+  tier: member
+  member: tadesse-destaw-belay
+- id: israel/AfriGuard-inst
   owner: israel
-  name: AmharicQA
+  name: AfriGuard-inst
   kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicQA
+  url: https://huggingface.co/datasets/israel/AfriGuard-inst
   task: null
   focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 1K<n<10K
-  downloads: 89
+  languages:
+  - Amharic
+  - Afaan Oromo
+  topics:
+  - safety
+  - llm-safety
+  - african-languages
+  - instruction-tuning
+  - alpaca
+  license: cc-by-4.0
+  size: 10K<n<100K
+  downloads: 130
   likes: 0
-  created: '2024-01-15'
-  modified: '2024-01-15'
+  created: '2026-09-09'
+  modified: '2026-09-30'
   arxiv: null
   owned: true
-  breadth: focused
-  language_count: 0
+  breadth: multilingual
+  language_count: 11
   tier: member
   member: israel-abebe-azime
 - id: EthioNLP/EthioLLM-s-70k
@@ -1605,7 +1739,7 @@ artifacts:
   - endpoints_compatible
   license: mit
   size: null
-  downloads: 87
+  downloads: 126
   likes: 2
   created: '2023-09-27'
   modified: '2024-04-03'
@@ -1615,33 +1749,6 @@ artifacts:
   language_count: 5
   team: ethionlp
   tier: ethionlp
-- id: masakhane/afrixnli-translate-test
-  owner: masakhane
-  name: afrixnli-translate-test
-  kind: dataset
-  url: https://huggingface.co/datasets/masakhane/afrixnli-translate-test
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  topics:
-  - afrixnli-tt
-  - afrixnli-translated
-  - afrixnli-translate-test
-  license: apache-2.0
-  size: 10K<n<100K
-  downloads: 77
-  likes: 0
-  created: '2024-05-10'
-  modified: '2024-05-14'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 17
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
 - id: Henok/age_dataset
   owner: Henok
   name: age_dataset
@@ -1654,7 +1761,7 @@ artifacts:
   topics: []
   license: cc
   size: 10K<n<100K
-  downloads: 72
+  downloads: 116
   likes: 2
   created: '2024-09-20'
   modified: '2024-10-15'
@@ -1664,6 +1771,476 @@ artifacts:
   language_count: 2
   tier: member
   member: henok-biadglign-ademtew
+- id: textdetox/Llama-pairwise-toxicity-evaluator
+  owner: textdetox
+  name: Llama-pairwise-toxicity-evaluator
+  kind: model
+  url: https://huggingface.co/textdetox/Llama-pairwise-toxicity-evaluator
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - llama
+  - text-generation
+  - generated_from_trainer
+  - trl
+  - sft
+  - conversational
+  license: apache-2.0
+  size: null
+  downloads: 106
+  likes: 1
+  created: '2025-08-07'
+  modified: '2025-08-07'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 10
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: EthioNLP/EthioPOS
+  owner: EthioNLP
+  name: EthioPOS
+  kind: dataset
+  url: https://huggingface.co/datasets/EthioNLP/EthioPOS
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: mit
+  size: 10M<n<100M
+  downloads: 106
+  likes: 0
+  created: '2024-03-13'
+  modified: '2024-03-13'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  team: ethionlp
+  tier: ethionlp
+- id: textdetox/Llama-pairwise-content-evaluator
+  owner: textdetox
+  name: Llama-pairwise-content-evaluator
+  kind: model
+  url: https://huggingface.co/textdetox/Llama-pairwise-content-evaluator
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - llama
+  - text-generation
+  - generated_from_trainer
+  - trl
+  - sft
+  - conversational
+  license: null
+  size: null
+  downloads: 106
+  likes: 0
+  created: '2025-08-07'
+  modified: '2025-08-07'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 10
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: uhhlt/am-roberta
+  owner: uhhlt
+  name: am-roberta
+  kind: model
+  url: https://huggingface.co/uhhlt/am-roberta
+  task: fill-mask
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - roberta
+  - fill-mask
+  - Amharic
+  - Semetic language
+  - endpoints_compatible
+  license: mit
+  size: null
+  downloads: 103
+  likes: 8
+  created: '2022-03-02'
+  modified: '2023-09-27'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 1
+  org: uhhlt
+  team: uhhlt
+  tier: ethionlp
+  member: seid-muhie-yimam
+- id: EthioNLP/EthioSenti
+  owner: EthioNLP
+  name: EthioSenti
+  kind: dataset
+  url: https://huggingface.co/datasets/EthioNLP/EthioSenti
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: mit
+  size: 10K<n<100K
+  downloads: 93
+  likes: 0
+  created: '2024-03-11'
+  modified: '2024-03-13'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  team: ethionlp
+  tier: ethionlp
+- id: israel/AmharicRoBERTa
+  owner: israel
+  name: AmharicRoBERTa
+  kind: model
+  url: https://huggingface.co/israel/AmharicRoBERTa
+  task: fill-mask
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - roberta
+  - fill-mask
+  - Amharic
+  - masked language model
+  - language model
+  - Ethiopia
+  license: cc-by-4.0
+  size: null
+  downloads: 87
+  likes: 1
+  created: '2022-10-18'
+  modified: '2022-10-22'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 1
+  tier: member
+  member: israel-abebe-azime
+- id: textdetox/detoxification_pairwise_content_evaluation
+  owner: textdetox
+  name: detoxification_pairwise_content_evaluation
+  kind: dataset
+  url: https://huggingface.co/datasets/textdetox/detoxification_pairwise_content_evaluation
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 83
+  likes: 0
+  created: '2025-05-18'
+  modified: '2025-07-22'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: israel/LLAMA-Walia-II
+  owner: israel
+  name: LLAMA-Walia-II
+  kind: model
+  url: https://huggingface.co/israel/LLAMA-Walia-II
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - llama
+  - text-generation
+  - en
+  - text-generation-inference
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 75
+  likes: 1
+  created: '2024-04-24'
+  modified: '2025-05-30'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  tier: member
+  member: israel-abebe-azime
+- id: Henok/aya_amharic_dataset
+  owner: Henok
+  name: aya_amharic_dataset
+  kind: dataset
+  url: https://huggingface.co/datasets/Henok/aya_amharic_dataset
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: apache-2.0
+  size: 1K<n<10K
+  downloads: 75
+  likes: 0
+  created: '2024-06-25'
+  modified: '2024-06-25'
+  arxiv: '2402.06619'
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: henok-biadglign-ademtew
+- id: textdetox/xlmr-base-toxicity-classifier
+  owner: textdetox
+  name: xlmr-base-toxicity-classifier
+  kind: model
+  url: https://huggingface.co/textdetox/xlmr-base-toxicity-classifier
+  task: text-classification
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - xlm-roberta
+  - text-classification
+  - en
+  - ru
+  - uk
+  - es
+  license: openrail++
+  size: null
+  downloads: 71
+  likes: 2
+  created: '2024-02-02'
+  modified: '2024-10-14'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: israel/AmharicXLMRoberta
+  owner: israel
+  name: AmharicXLMRoberta
+  kind: model
+  url: https://huggingface.co/israel/AmharicXLMRoberta
+  task: fill-mask
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - xlm-roberta
+  - fill-mask
+  - Amharic
+  - masked language model
+  - language model
+  - Ethiopia
+  license: cc-by-4.0
+  size: null
+  downloads: 69
+  likes: 2
+  created: '2022-10-25'
+  modified: '2022-10-25'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 1
+  tier: member
+  member: israel-abebe-azime
+- id: israel/AmharicQA
+  owner: israel
+  name: AmharicQA
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicQA
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 1K<n<10K
+  downloads: 68
+  likes: 0
+  created: '2024-01-15'
+  modified: '2024-01-15'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: textdetox/detoxification_pairwise_style_evaluation
+  owner: textdetox
+  name: detoxification_pairwise_style_evaluation
+  kind: dataset
+  url: https://huggingface.co/datasets/textdetox/detoxification_pairwise_style_evaluation
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 68
+  likes: 0
+  created: '2025-05-18'
+  modified: '2025-07-22'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: Atnafu/English-Amharic-MT
+  owner: Atnafu
+  name: English-Amharic-MT
+  kind: model
+  url: https://huggingface.co/Atnafu/English-Amharic-MT
+  task: translation
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - m2m_100
+  - text2text-generation
+  - translation
+  - en
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 62
+  likes: 0
+  created: '2023-09-22'
+  modified: '2024-03-17'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  tier: member
+  member: atnafu-lambebo-tonja
+- id: EthioNLP/Amharic_LLAMA_MT
+  owner: EthioNLP
+  name: Amharic_LLAMA_MT
+  kind: dataset
+  url: https://huggingface.co/datasets/EthioNLP/Amharic_LLAMA_MT
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: null
+  size: 100K<n<1M
+  downloads: 60
+  likes: 0
+  created: '2024-03-13'
+  modified: '2025-05-30'
+  arxiv: '2402.08015'
+  owned: true
+  breadth: focused
+  language_count: 2
+  team: ethionlp
+  tier: ethionlp
+- id: EthioNLP/EthioLLM-b-250K
+  owner: EthioNLP
+  name: EthioLLM-b-250K
+  kind: model
+  url: https://huggingface.co/EthioNLP/EthioLLM-b-250K
+  task: fill-mask
+  focus: models
+  languages: []
+  topics:
+  - xlm-roberta
+  - fill-mask
+  - generated_from_trainer
+  - endpoints_compatible
+  license: mit
+  size: null
+  downloads: 56
+  likes: 0
+  created: '2023-10-02'
+  modified: '2023-10-02'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  team: ethionlp
+  tier: ethionlp
+- id: seyyaw/whisper-finetuned-amharic
+  owner: seyyaw
+  name: whisper-finetuned-amharic
+  kind: model
+  url: https://huggingface.co/seyyaw/whisper-finetuned-amharic
+  task: automatic-speech-recognition
+  focus: applications
+  languages: []
+  topics:
+  - whisper
+  - automatic-speech-recognition
+  - generated_from_trainer
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 54
+  likes: 1
+  created: '2025-02-01'
+  modified: '2025-02-06'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: seid-muhie-yimam
+- id: israel/AmharicStoryQA_with_Amharic_Answers
+  owner: israel
+  name: AmharicStoryQA_with_Amharic_Answers
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicStoryQA_with_Amharic_Answers
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 1K<n<10K
+  downloads: 53
+  likes: 0
+  created: '2025-11-06'
+  modified: '2025-11-06'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: hopegeb/English-amharic-Tigrigna-Dict
+  owner: hopegeb
+  name: English-amharic-Tigrigna-Dict
+  kind: dataset
+  url: https://huggingface.co/datasets/hopegeb/English-amharic-Tigrigna-Dict
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: mit
+  size: 1K<n<10K
+  downloads: 49
+  likes: 0
+  created: '2024-11-25'
+  modified: '2024-11-25'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: related
+  via_member: hope
 - id: EthioNLP/EthioLLM-l-250K
   owner: EthioNLP
   name: EthioLLM-l-250K
@@ -1684,7 +2261,7 @@ artifacts:
   - endpoints_compatible
   license: mit
   size: null
-  downloads: 71
+  downloads: 46
   likes: 1
   created: '2023-10-04'
   modified: '2024-04-03'
@@ -1694,6 +2271,80 @@ artifacts:
   language_count: 5
   team: ethionlp
   tier: ethionlp
+- id: afrisynt/amharic_dpo
+  owner: afrisynt
+  name: amharic_dpo
+  kind: dataset
+  url: https://huggingface.co/datasets/afrisynt/amharic_dpo
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 1K<n<10K
+  downloads: 42
+  likes: 0
+  created: '2025-12-05'
+  modified: '2025-12-05'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: afrisynt
+  tier: related
+  via_member: israel-abebe-azime
+- id: israel/AfriGuard-afroxlmrguard
+  owner: israel
+  name: AfriGuard-afroxlmrguard
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AfriGuard-afroxlmrguard
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  topics:
+  - safety
+  - llm-safety
+  - african-languages
+  - guardrail
+  - afroxlmr
+  license: cc-by-4.0
+  size: 10K<n<100K
+  downloads: 41
+  likes: 0
+  created: '2026-09-30'
+  modified: '2026-09-30'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 11
+  tier: member
+  member: israel-abebe-azime
+- id: uhhlt/amharic-stopwords
+  owner: uhhlt
+  name: amharic-stopwords
+  kind: dataset
+  url: https://huggingface.co/datasets/uhhlt/amharic-stopwords
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: apache-2.0
+  size: n<1K
+  downloads: 40
+  likes: 1
+  created: '2024-08-01'
+  modified: '2024-08-01'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 1
+  org: uhhlt
+  team: uhhlt
+  tier: ethionlp
+  member: seid-muhie-yimam
 - id: EthioNLP/EthioLLM-l-70K
   owner: EthioNLP
   name: EthioLLM-l-70K
@@ -1714,7 +2365,7 @@ artifacts:
   - endpoints_compatible
   license: mit
   size: null
-  downloads: 65
+  downloads: 39
   likes: 2
   created: '2023-10-04'
   modified: '2024-04-03'
@@ -1724,6 +2375,27 @@ artifacts:
   language_count: 5
   team: ethionlp
   tier: ethionlp
+- id: israel/AmharicSpellCheck
+  owner: israel
+  name: AmharicSpellCheck
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicSpellCheck
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 39
+  likes: 0
+  created: '2024-01-11'
+  modified: '2024-01-11'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
 - id: EthioNLP/EthioLLM-b-70k
   owner: EthioNLP
   name: EthioLLM-b-70k
@@ -1739,7 +2411,7 @@ artifacts:
   - endpoints_compatible
   license: mit
   size: null
-  downloads: 53
+  downloads: 37
   likes: 0
   created: '2023-10-04'
   modified: '2023-10-04'
@@ -1749,1207 +2421,29 @@ artifacts:
   language_count: 0
   team: ethionlp
   tier: ethionlp
-- id: EthioNLP/EthioLLM-b-250K
-  owner: EthioNLP
-  name: EthioLLM-b-250K
-  kind: model
-  url: https://huggingface.co/EthioNLP/EthioLLM-b-250K
-  task: fill-mask
-  focus: models
-  languages: []
-  topics:
-  - xlm-roberta
-  - fill-mask
-  - generated_from_trainer
-  - endpoints_compatible
-  license: mit
-  size: null
-  downloads: 50
-  likes: 0
-  created: '2023-10-02'
-  modified: '2023-10-02'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  team: ethionlp
-  tier: ethionlp
-- id: israel/AmharicStoryQA
-  owner: israel
-  name: AmharicStoryQA
+- id: yosiasz/voa_news_amharic
+  owner: yosiasz
+  name: voa_news_amharic
   kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicStoryQA
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: cc-by-4.0
-  size: 1K<n<10K
-  downloads: 48
-  likes: 2
-  created: '2025-10-10'
-  modified: '2025-10-10'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: EthioNLP/EthioPOS
-  owner: EthioNLP
-  name: EthioPOS
-  kind: dataset
-  url: https://huggingface.co/datasets/EthioNLP/EthioPOS
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: mit
-  size: 10M<n<100M
-  downloads: 48
-  likes: 0
-  created: '2024-03-13'
-  modified: '2024-03-13'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  team: ethionlp
-  tier: ethionlp
-- id: EthioNLP/Amharic_LLAMA_MT
-  owner: EthioNLP
-  name: Amharic_LLAMA_MT
-  kind: dataset
-  url: https://huggingface.co/datasets/EthioNLP/Amharic_LLAMA_MT
+  url: https://huggingface.co/datasets/yosiasz/voa_news_amharic
   task: null
   focus: data
   languages:
   - Amharic
-  topics: []
-  license: null
-  size: 100K<n<1M
-  downloads: 44
-  likes: 0
-  created: '2024-03-13'
-  modified: '2025-05-30'
-  arxiv: '2402.08015'
-  owned: true
-  breadth: focused
-  language_count: 2
-  team: ethionlp
-  tier: ethionlp
-- id: seyyaw/whisper-finetuned-amharic
-  owner: seyyaw
-  name: whisper-finetuned-amharic
-  kind: model
-  url: https://huggingface.co/seyyaw/whisper-finetuned-amharic
-  task: automatic-speech-recognition
-  focus: applications
-  languages: []
   topics:
-  - whisper
-  - automatic-speech-recognition
-  - generated_from_trainer
-  - endpoints_compatible
+  - news
   license: apache-2.0
-  size: null
-  downloads: 39
-  likes: 1
-  created: '2025-02-01'
-  modified: '2025-02-06'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: seid-muhie-yimam
-- id: Atnafu/English-Amharic-MT
-  owner: Atnafu
-  name: English-Amharic-MT
-  kind: model
-  url: https://huggingface.co/Atnafu/English-Amharic-MT
-  task: translation
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - m2m_100
-  - text2text-generation
-  - translation
-  - en
-  - endpoints_compatible
-  license: apache-2.0
-  size: null
-  downloads: 37
-  likes: 0
-  created: '2023-09-22'
-  modified: '2024-03-17'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  tier: member
-  member: atnafu-lambebo-tonja
-- id: masakhane/zephyr-7b-gemma-sft-african-alpaca
-  owner: masakhane
-  name: zephyr-7b-gemma-sft-african-alpaca
-  kind: model
-  url: https://huggingface.co/masakhane/zephyr-7b-gemma-sft-african-alpaca
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - gemma
-  - text-generation
-  - alignment-handbook
-  - trl
-  - sft
-  - generated_from_trainer
-  license: gemma
-  size: null
+  size: n<1K
   downloads: 36
-  likes: 1
-  created: '2024-04-11'
-  modified: '2024-04-16'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 6
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: dagn/expanded-amharic-news-dataset
-  owner: dagn
-  name: expanded-amharic-news-dataset
-  kind: dataset
-  url: https://huggingface.co/datasets/dagn/expanded-amharic-news-dataset
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: mit
-  size: 100K<n<1M
-  downloads: 35
   likes: 0
-  created: '2025-12-13'
-  modified: '2025-12-21'
-  arxiv: '2103.05639'
-  owned: true
-  breadth: focused
-  language_count: 1
-  tier: related
-  via_member: dagnachew-mekonnen
-- id: israel/LLAMA-Walia-I
-  owner: israel
-  name: LLAMA-Walia-I
-  kind: model
-  url: https://huggingface.co/israel/LLAMA-Walia-I
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - llama
-  - text-generation
-  - en
-  - text-generation-inference
-  - endpoints_compatible
-  license: apache-2.0
-  size: null
-  downloads: 34
-  likes: 0
-  created: '2024-04-25'
-  modified: '2025-05-30'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  tier: member
-  member: israel-abebe-azime
-- id: uhhlt/amharic-stopwords
-  owner: uhhlt
-  name: amharic-stopwords
-  kind: dataset
-  url: https://huggingface.co/datasets/uhhlt/amharic-stopwords
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: apache-2.0
-  size: n<1K
-  downloads: 32
-  likes: 1
-  created: '2024-08-01'
-  modified: '2024-08-01'
+  created: '2025-12-02'
+  modified: '2025-12-02'
   arxiv: null
   owned: true
   breadth: focused
   language_count: 1
-  org: uhhlt
-  team: uhhlt
-  tier: ethionlp
-  member: seid-muhie-yimam
-- id: afrisynt/amharic_dpo
-  owner: afrisynt
-  name: amharic_dpo
-  kind: dataset
-  url: https://huggingface.co/datasets/afrisynt/amharic_dpo
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 1K<n<10K
-  downloads: 32
-  likes: 0
-  created: '2025-12-05'
-  modified: '2025-12-05'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: afrisynt
   tier: related
-  via_member: israel-abebe-azime
-- id: uhhlt/amharic-hate-speech
-  owner: uhhlt
-  name: amharic-hate-speech
-  kind: model
-  url: https://huggingface.co/uhhlt/amharic-hate-speech
-  task: text-classification
-  focus: applications
-  languages: []
-  topics:
-  - roberta
-  - text-classification
-  - generated_from_trainer
-  - text-embeddings-inference
-  - endpoints_compatible
-  license: mit
-  size: null
-  downloads: 32
-  likes: 0
-  created: '2024-07-20'
-  modified: '2024-07-20'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: uhhlt
-  team: uhhlt
-  tier: ethionlp
-  member: seid-muhie-yimam
-- id: mogesa/amharic_summarization_mt5
-  owner: mogesa
-  name: amharic_summarization_mt5
-  kind: model
-  url: https://huggingface.co/mogesa/amharic_summarization_mt5
-  task: summarization
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - mt5
-  - text2text-generation
-  - summarization
-  - amharic
-  - low-resource
-  - endpoints_compatible
-  license: apache-2.0
-  size: null
-  downloads: 30
-  likes: 0
-  created: '2025-02-25'
-  modified: '2025-12-23'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 1
-  tier: member
-  member: moges-ahmed-mehamed
-- id: Henok/aya_amharic_dataset
-  owner: Henok
-  name: aya_amharic_dataset
-  kind: dataset
-  url: https://huggingface.co/datasets/Henok/aya_amharic_dataset
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: apache-2.0
-  size: 1K<n<10K
-  downloads: 29
-  likes: 0
-  created: '2024-06-25'
-  modified: '2024-06-25'
-  arxiv: '2402.06619'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: henok-biadglign-ademtew
-- id: yonas/AmhQA_Multitask-small
-  owner: yonas
-  name: AmhQA_Multitask-small
-  kind: model
-  url: https://huggingface.co/yonas/AmhQA_Multitask-small
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - mt5
-  - text2text-generation
-  - text-to-text
-  - ner
-  - sentiment
-  - qa
-  license: cc-by-nc-4.0
-  size: null
-  downloads: 29
-  likes: 0
-  created: '2024-07-07'
-  modified: '2024-07-08'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 1
-  tier: member
-  member: yonas-chanie
-- id: israel/AmharicStoryQA_with_Amharic_Answers
-  owner: israel
-  name: AmharicStoryQA_with_Amharic_Answers
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicStoryQA_with_Amharic_Answers
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 1K<n<10K
-  downloads: 28
-  likes: 0
-  created: '2025-11-06'
-  modified: '2025-11-06'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: mogesa/Roberta-amharic-news-sentence-transformer
-  owner: mogesa
-  name: Roberta-amharic-news-sentence-transformer
-  kind: model
-  url: https://huggingface.co/mogesa/Roberta-amharic-news-sentence-transformer
-  task: sentence-similarity
-  focus: models
-  languages: []
-  topics:
-  - sentence-transformers
-  - xlm-roberta
-  - sentence-similarity
-  - feature-extraction
-  - generated_from_trainer
-  - text-embeddings-inference
-  license: null
-  size: null
-  downloads: 25
-  likes: 0
-  created: '2025-04-26'
-  modified: '2025-04-26'
-  arxiv: '1908.10084'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: moges-ahmed-mehamed
-- id: textdetox/detoxification_pairwise_content_evaluation
-  owner: textdetox
-  name: detoxification_pairwise_content_evaluation
-  kind: dataset
-  url: https://huggingface.co/datasets/textdetox/detoxification_pairwise_content_evaluation
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: null
-  size: 10K<n<100K
-  downloads: 25
-  likes: 0
-  created: '2025-05-18'
-  modified: '2025-07-22'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: israel/test
-  owner: israel
-  name: test
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/test
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  topics:
-  - safety
-  - llm-safety
-  - african-languages
-  - red-teaming
-  license: cc-by-4.0
-  size: 10K<n<100K
-  downloads: 24
-  likes: 0
-  created: '2025-04-05'
-  modified: '2026-10-23'
-  arxiv: '2610.26474'
-  owned: true
-  breadth: multilingual
-  language_count: 10
-  tier: member
-  member: israel-abebe-azime
-- id: israel/AmharicStoryQA_instruction-tuning
-  owner: israel
-  name: AmharicStoryQA_instruction-tuning
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicStoryQA_instruction-tuning
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 1K<n<10K
-  downloads: 23
-  likes: 0
-  created: '2025-11-06'
-  modified: '2025-11-06'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: textdetox/Llama-pairwise-toxicity-evaluator
-  owner: textdetox
-  name: Llama-pairwise-toxicity-evaluator
-  kind: model
-  url: https://huggingface.co/textdetox/Llama-pairwise-toxicity-evaluator
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - llama
-  - text-generation
-  - generated_from_trainer
-  - trl
-  - sft
-  - conversational
-  license: apache-2.0
-  size: null
-  downloads: 22
-  likes: 1
-  created: '2025-08-07'
-  modified: '2025-08-07'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 10
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: textdetox/mbart-detox-baseline
-  owner: textdetox
-  name: mbart-detox-baseline
-  kind: model
-  url: https://huggingface.co/textdetox/mbart-detox-baseline
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - mbart
-  - text2text-generation
-  - detoxification
-  - style_transfer
-  - en
-  - ar
-  license: openrail++
-  size: null
-  downloads: 22
-  likes: 0
-  created: '2024-09-05'
-  modified: '2024-10-14'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: Mesay/amharic-fake-news-detection-mBERT
-  owner: Mesay
-  name: amharic-fake-news-detection-mBERT
-  kind: model
-  url: https://huggingface.co/Mesay/amharic-fake-news-detection-mBERT
-  task: text-classification
-  focus: applications
-  languages: []
-  topics:
-  - bert
-  - text-classification
-  - text-embeddings-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 21
-  likes: 0
-  created: '2023-04-30'
-  modified: '2023-04-30'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: mesay-gemeda-yigezu
-- id: israel/AfriGuard-afroxlmrguard
-  owner: israel
-  name: AfriGuard-afroxlmrguard
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AfriGuard-afroxlmrguard
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  topics:
-  - safety
-  - llm-safety
-  - african-languages
-  - guardrail
-  - afroxlmr
-  license: cc-by-4.0
-  size: 10K<n<100K
-  downloads: 21
-  likes: 0
-  created: '2026-09-30'
-  modified: '2026-09-30'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 11
-  tier: member
-  member: israel-abebe-azime
-- id: abenezer444/amharic_wav2vec2
-  owner: abenezer444
-  name: amharic_wav2vec2
-  kind: model
-  url: https://huggingface.co/abenezer444/amharic_wav2vec2
-  task: automatic-speech-recognition
-  focus: applications
-  languages: []
-  topics:
-  - tensorboard
-  - wav2vec2
-  - automatic-speech-recognition
-  - generated_from_trainer
-  - endpoints_compatible
-  license: apache-2.0
-  size: null
-  downloads: 20
-  likes: 0
-  created: '2025-03-08'
-  modified: '2025-03-08'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: related
-  via_member: abenezer-melaku
-- id: israel/AmharicRoBERTa
-  owner: israel
-  name: AmharicRoBERTa
-  kind: model
-  url: https://huggingface.co/israel/AmharicRoBERTa
-  task: fill-mask
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - roberta
-  - fill-mask
-  - Amharic
-  - masked language model
-  - language model
-  - Ethiopia
-  license: cc-by-4.0
-  size: null
-  downloads: 20
-  likes: 0
-  created: '2022-10-18'
-  modified: '2022-10-22'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 1
-  tier: member
-  member: israel-abebe-azime
-- id: textdetox/Llama-pairwise-content-evaluator
-  owner: textdetox
-  name: Llama-pairwise-content-evaluator
-  kind: model
-  url: https://huggingface.co/textdetox/Llama-pairwise-content-evaluator
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - llama
-  - text-generation
-  - generated_from_trainer
-  - trl
-  - sft
-  - conversational
-  license: null
-  size: null
-  downloads: 20
-  likes: 0
-  created: '2025-08-07'
-  modified: '2025-08-07'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 10
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: Atnafu/eng_amh_unnormalized-nllb_600M_eng2geez-un
-  owner: Atnafu
-  name: eng_amh_unnormalized-nllb_600M_eng2geez-un
-  kind: model
-  url: https://huggingface.co/Atnafu/eng_amh_unnormalized-nllb_600M_eng2geez-un
-  task: null
-  focus: models
-  languages: []
-  topics:
-  - m2m_100
-  - text2text-generation
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 19
-  likes: 0
-  created: '2025-05-02'
-  modified: '2025-05-02'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: atnafu-lambebo-tonja
-- id: hopegeb/English-amharic-Tigrigna-Dict
-  owner: hopegeb
-  name: English-amharic-Tigrigna-Dict
-  kind: dataset
-  url: https://huggingface.co/datasets/hopegeb/English-amharic-Tigrigna-Dict
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: mit
-  size: 1K<n<10K
-  downloads: 19
-  likes: 0
-  created: '2024-11-25'
-  modified: '2024-11-25'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: related
-  via_member: hope
-- id: textdetox/detoxification_pairwise_style_evaluation
-  owner: textdetox
-  name: detoxification_pairwise_style_evaluation
-  kind: dataset
-  url: https://huggingface.co/datasets/textdetox/detoxification_pairwise_style_evaluation
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: null
-  size: 10K<n<100K
-  downloads: 19
-  likes: 0
-  created: '2025-05-18'
-  modified: '2025-07-22'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: uhhlt/amharic-detox
-  owner: uhhlt
-  name: amharic-detox
-  kind: dataset
-  url: https://huggingface.co/datasets/uhhlt/amharic-detox
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 1K<n<10K
-  downloads: 19
-  likes: 0
-  created: '2024-07-21'
-  modified: '2024-07-21'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: uhhlt
-  team: uhhlt
-  tier: ethionlp
-  member: seid-muhie-yimam
-- id: israel/AmharicXLMRoberta
-  owner: israel
-  name: AmharicXLMRoberta
-  kind: model
-  url: https://huggingface.co/israel/AmharicXLMRoberta
-  task: fill-mask
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - xlm-roberta
-  - fill-mask
-  - Amharic
-  - masked language model
-  - language model
-  - Ethiopia
-  license: cc-by-4.0
-  size: null
-  downloads: 18
-  likes: 1
-  created: '2022-10-25'
-  modified: '2022-10-25'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 1
-  tier: member
-  member: israel-abebe-azime
-- id: Atnafu/Amharic-English-MT
-  owner: Atnafu
-  name: Amharic-English-MT
-  kind: model
-  url: https://huggingface.co/Atnafu/Amharic-English-MT
-  task: translation
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - m2m_100
-  - text2text-generation
-  - translation
-  - en
-  - endpoints_compatible
-  license: apache-2.0
-  size: null
-  downloads: 18
-  likes: 0
-  created: '2023-09-21'
-  modified: '2024-03-17'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  tier: member
-  member: atnafu-lambebo-tonja
-- id: masakhane/m2m100_418M_amh_en_rel
-  owner: masakhane
-  name: m2m100_418M_amh_en_rel
-  kind: model
-  url: https://huggingface.co/masakhane/m2m100_418M_amh_en_rel
-  task: null
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - m2m_100
-  - text2text-generation
-  - en
-  - endpoints_compatible
-  license: cc-by-nc-4.0
-  size: null
-  downloads: 18
-  likes: 0
-  created: '2022-08-25'
-  modified: '2022-09-24'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: masakhane/m2m100_418M_en_amh_rel
-  owner: masakhane
-  name: m2m100_418M_en_amh_rel
-  kind: model
-  url: https://huggingface.co/masakhane/m2m100_418M_en_amh_rel
-  task: null
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - m2m_100
-  - text2text-generation
-  - en
-  - endpoints_compatible
-  license: cc-by-nc-4.0
-  size: null
-  downloads: 18
-  likes: 0
-  created: '2022-08-25'
-  modified: '2022-09-24'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  org: masakhane
-  tier: related
-  via_member: atnafu-lambebo-tonja
-- id: Walelign/Amharic_STI_QA_Dataset
-  owner: Walelign
-  name: Amharic_STI_QA_Dataset
-  kind: dataset
-  url: https://huggingface.co/datasets/Walelign/Amharic_STI_QA_Dataset
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics:
-  - medical
-  - healthcare
-  - amharic-nlp
-  - low-resource-languages
-  license: cc-by-nc-4.0
-  size: 1K<n<10K
-  downloads: 16
-  likes: 0
-  created: '2026-04-14'
-  modified: '2026-04-14'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  tier: member
-  member: walelign-tewabe-sewunetie
-- id: textdetox/mt5-xl-detox-baseline
-  owner: textdetox
-  name: mt5-xl-detox-baseline
-  kind: model
-  url: https://huggingface.co/textdetox/mt5-xl-detox-baseline
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - mt5
-  - text2text-generation
-  - detoxification
-  - style_transfer
-  - en
-  - ar
-  license: mit
-  size: null
-  downloads: 15
-  likes: 2
-  created: '2024-04-26'
-  modified: '2024-10-14'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 9
-  org: textdetox
-  tier: related
-  via_member: seid-muhie-yimam
-- id: EthioNLP/Gender-Bias-Evaluation-Dataset
-  owner: EthioNLP
-  name: Gender-Bias-Evaluation-Dataset
-  kind: dataset
-  url: https://huggingface.co/datasets/EthioNLP/Gender-Bias-Evaluation-Dataset
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: null
-  downloads: 15
-  likes: 0
-  created: '2024-05-25'
-  modified: '2025-05-27'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  team: ethionlp
-  tier: ethionlp
-- id: israel/AfriGuard-inst
-  owner: israel
-  name: AfriGuard-inst
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AfriGuard-inst
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  topics:
-  - safety
-  - llm-safety
-  - african-languages
-  - instruction-tuning
-  - alpaca
-  license: cc-by-4.0
-  size: 10K<n<100K
-  downloads: 15
-  likes: 0
-  created: '2026-09-09'
-  modified: '2026-09-30'
-  arxiv: null
-  owned: true
-  breadth: multilingual
-  language_count: 11
-  tier: member
-  member: israel-abebe-azime
-- id: Atnafu/amharic_xlmr_large
-  owner: Atnafu
-  name: amharic_xlmr_large
-  kind: model
-  url: https://huggingface.co/Atnafu/amharic_xlmr_large
-  task: fill-mask
-  focus: models
-  languages: []
-  topics:
-  - xlm-roberta
-  - fill-mask
-  - generated_from_trainer
-  - endpoints_compatible
-  license: mit
-  size: null
-  downloads: 14
-  likes: 0
-  created: '2023-06-16'
-  modified: '2023-06-16'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: atnafu-lambebo-tonja
-- id: Tadesse/amharic_qa
-  owner: Tadesse
-  name: amharic_qa
-  kind: dataset
-  url: https://huggingface.co/datasets/Tadesse/amharic_qa
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 1K<n<10K
-  downloads: 14
-  likes: 0
-  created: '2025-04-06'
-  modified: '2025-04-06'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: tadesse-destaw-belay
-- id: Walelign/Amharic_SRH_Dataset
-  owner: Walelign
-  name: Amharic_SRH_Dataset
-  kind: dataset
-  url: https://huggingface.co/datasets/Walelign/Amharic_SRH_Dataset
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: cc-by-nc-4.0
-  size: 1K<n<10K
-  downloads: 14
-  likes: 0
-  created: '2025-05-06'
-  modified: '2025-05-06'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: walelign-tewabe-sewunetie
-- id: Atnafu/amharic_xlmr_base
-  owner: Atnafu
-  name: amharic_xlmr_base
-  kind: model
-  url: https://huggingface.co/Atnafu/amharic_xlmr_base
-  task: fill-mask
-  focus: models
-  languages: []
-  topics:
-  - xlm-roberta
-  - fill-mask
-  - generated_from_trainer
-  - endpoints_compatible
-  license: mit
-  size: null
-  downloads: 13
-  likes: 0
-  created: '2023-06-17'
-  modified: '2023-06-17'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: atnafu-lambebo-tonja
-- id: Tadesse/English-Amharic-MT-Norm_TD
-  owner: Tadesse
-  name: English-Amharic-MT-Norm_TD
-  kind: model
-  url: https://huggingface.co/Tadesse/English-Amharic-MT-Norm_TD
-  task: null
-  focus: models
-  languages: []
-  topics:
-  - transformer
-  license: null
-  size: null
-  downloads: 13
-  likes: 0
-  created: '2025-02-21'
-  modified: '2025-02-21'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: tadesse-destaw-belay
-- id: Atnafu/nllb_600M_eng2geez-un
-  owner: Atnafu
-  name: nllb_600M_eng2geez-un
-  kind: model
-  url: https://huggingface.co/Atnafu/nllb_600M_eng2geez-un
-  task: null
-  focus: models
-  languages: []
-  topics:
-  - m2m_100
-  - text2text-generation
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 12
-  likes: 0
-  created: '2025-05-02'
-  modified: '2025-05-02'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: atnafu-lambebo-tonja
-- id: EthioNLP/amharic_mt5_small
-  owner: EthioNLP
-  name: amharic_mt5_small
-  kind: model
-  url: https://huggingface.co/EthioNLP/amharic_mt5_small
-  task: null
-  focus: models
-  languages:
-  - Amharic
-  - Tigrinya
-  - Afaan Oromo
-  - Ge'ez
-  topics:
-  - t5
-  - text2text-generation
-  - endpoints_compatible
-  license: mit
-  size: null
-  downloads: 12
-  likes: 0
-  created: '2024-02-20'
-  modified: '2024-04-03'
-  arxiv: '2403.13737'
-  owned: true
-  breadth: focused
-  language_count: 5
-  team: ethionlp
-  tier: ethionlp
-- id: israel/AmharicASR
-  owner: israel
-  name: AmharicASR
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicASR
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: n<1K
-  downloads: 12
-  likes: 0
-  created: '2024-05-06'
-  modified: '2024-05-06'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-all
-  owner: israel
-  name: AmharicStoryQA_Llama-3.1-8B-Instruct-llama-all
-  kind: model
-  url: https://huggingface.co/israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-all
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 12
-  likes: 0
-  created: '2025-11-21'
-  modified: '2025-12-14'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
+  via_member: tito
 - id: ethiospeech01/w2v2-bert-ethio-v5
   owner: ethiospeech01
   name: w2v2-bert-ethio-v5
@@ -2972,7 +2466,7 @@ artifacts:
   - endpoints_compatible
   license: null
   size: null
-  downloads: 10
+  downloads: 35
   likes: 0
   created: '2026-09-27'
   modified: '2026-09-27'
@@ -2984,83 +2478,543 @@ artifacts:
   team: ethiospeech
   tier: ethionlp
   member: seid-muhie-yimam
-- id: yosiasz/voa_news_amharic
-  owner: yosiasz
-  name: voa_news_amharic
-  kind: dataset
-  url: https://huggingface.co/datasets/yosiasz/voa_news_amharic
-  task: null
-  focus: data
+- id: mogesa/amharic_summarization_mt5
+  owner: mogesa
+  name: amharic_summarization_mt5
+  kind: model
+  url: https://huggingface.co/mogesa/amharic_summarization_mt5
+  task: summarization
+  focus: applications
   languages:
   - Amharic
   topics:
-  - news
+  - mt5
+  - text2text-generation
+  - summarization
+  - amharic
+  - low-resource
+  - endpoints_compatible
   license: apache-2.0
-  size: n<1K
-  downloads: 10
+  size: null
+  downloads: 33
   likes: 0
-  created: '2025-12-02'
-  modified: '2025-12-02'
-  arxiv: null
+  created: '2025-02-25'
+  modified: '2025-12-23'
+  arxiv: '1910.09700'
   owned: true
   breadth: focused
   language_count: 1
-  tier: related
-  via_member: tito
-- id: Tadesse/English-Amharic-MT-UnNorm
-  owner: Tadesse
-  name: English-Amharic-MT-UnNorm
+  tier: member
+  member: moges-ahmed-mehamed
+- id: textdetox/mbart-detox-baseline
+  owner: textdetox
+  name: mbart-detox-baseline
   kind: model
-  url: https://huggingface.co/Tadesse/English-Amharic-MT-UnNorm
-  task: null
+  url: https://huggingface.co/textdetox/mbart-detox-baseline
+  task: text-generation
   focus: models
+  languages:
+  - Amharic
+  topics:
+  - mbart
+  - text2text-generation
+  - detoxification
+  - style_transfer
+  - en
+  - ar
+  license: openrail++
+  size: null
+  downloads: 33
+  likes: 0
+  created: '2024-09-05'
+  modified: '2024-10-14'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: yonas/AmhQA_Multitask-small
+  owner: yonas
+  name: AmhQA_Multitask-small
+  kind: model
+  url: https://huggingface.co/yonas/AmhQA_Multitask-small
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - mt5
+  - text2text-generation
+  - text-to-text
+  - ner
+  - sentiment
+  - qa
+  license: cc-by-nc-4.0
+  size: null
+  downloads: 32
+  likes: 0
+  created: '2024-07-07'
+  modified: '2024-07-08'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 1
+  tier: member
+  member: yonas-chanie
+- id: israel/AmharicZefen
+  owner: israel
+  name: AmharicZefen
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicZefen
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: n<1K
+  downloads: 31
+  likes: 1
+  created: '2024-01-16'
+  modified: '2024-01-16'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: EthioNLP/Gender-Bias-Evaluation-Dataset
+  owner: EthioNLP
+  name: Gender-Bias-Evaluation-Dataset
+  kind: dataset
+  url: https://huggingface.co/datasets/EthioNLP/Gender-Bias-Evaluation-Dataset
+  task: null
+  focus: data
   languages: []
   topics: []
   license: null
   size: null
-  downloads: 9
+  downloads: 30
+  likes: 1
+  created: '2024-05-25'
+  modified: '2025-05-27'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  team: ethionlp
+  tier: ethionlp
+- id: uhhlt/amharic-detox
+  owner: uhhlt
+  name: amharic-detox
+  kind: dataset
+  url: https://huggingface.co/datasets/uhhlt/amharic-detox
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 1K<n<10K
+  downloads: 30
   likes: 0
-  created: '2025-02-14'
-  modified: '2025-02-18'
+  created: '2024-07-21'
+  modified: '2024-07-21'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: uhhlt
+  team: uhhlt
+  tier: ethionlp
+  member: seid-muhie-yimam
+- id: Atnafu/amharic_xlmr_base
+  owner: Atnafu
+  name: amharic_xlmr_base
+  kind: model
+  url: https://huggingface.co/Atnafu/amharic_xlmr_base
+  task: fill-mask
+  focus: models
+  languages: []
+  topics:
+  - xlm-roberta
+  - fill-mask
+  - generated_from_trainer
+  - endpoints_compatible
+  license: mit
+  size: null
+  downloads: 28
+  likes: 1
+  created: '2023-06-17'
+  modified: '2023-06-17'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: atnafu-lambebo-tonja
+- id: masakhane/zephyr-7b-gemma-sft-african-alpaca
+  owner: masakhane
+  name: zephyr-7b-gemma-sft-african-alpaca
+  kind: model
+  url: https://huggingface.co/masakhane/zephyr-7b-gemma-sft-african-alpaca
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - gemma
+  - text-generation
+  - alignment-handbook
+  - trl
+  - sft
+  - generated_from_trainer
+  license: gemma
+  size: null
+  downloads: 28
+  likes: 1
+  created: '2024-04-11'
+  modified: '2024-04-16'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 6
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: EthioNLP/amharic_mt5_small
+  owner: EthioNLP
+  name: amharic_mt5_small
+  kind: model
+  url: https://huggingface.co/EthioNLP/amharic_mt5_small
+  task: null
+  focus: models
+  languages:
+  - Amharic
+  - Tigrinya
+  - Afaan Oromo
+  - Ge'ez
+  topics:
+  - t5
+  - text2text-generation
+  - endpoints_compatible
+  license: mit
+  size: null
+  downloads: 27
+  likes: 0
+  created: '2024-02-20'
+  modified: '2024-04-03'
+  arxiv: '2403.13737'
+  owned: true
+  breadth: focused
+  language_count: 5
+  team: ethionlp
+  tier: ethionlp
+- id: israel/AmharicStoryQA_instruction-tuning
+  owner: israel
+  name: AmharicStoryQA_instruction-tuning
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicStoryQA_instruction-tuning
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 1K<n<10K
+  downloads: 27
+  likes: 0
+  created: '2025-11-06'
+  modified: '2025-11-06'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: Atnafu/Amharic-English-MT
+  owner: Atnafu
+  name: Amharic-English-MT
+  kind: model
+  url: https://huggingface.co/Atnafu/Amharic-English-MT
+  task: translation
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - m2m_100
+  - text2text-generation
+  - translation
+  - en
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 26
+  likes: 0
+  created: '2023-09-21'
+  modified: '2024-03-17'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  tier: member
+  member: atnafu-lambebo-tonja
+- id: Tadesse/amharic_qa
+  owner: Tadesse
+  name: amharic_qa
+  kind: dataset
+  url: https://huggingface.co/datasets/Tadesse/amharic_qa
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 1K<n<10K
+  downloads: 25
+  likes: 0
+  created: '2025-04-06'
+  modified: '2025-04-06'
   arxiv: null
   owned: true
   breadth: focused
   language_count: 0
   tier: member
   member: tadesse-destaw-belay
-- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct
-  owner: afrisynt
-  name: amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct
+- id: textdetox/mt5-xl-detox-baseline
+  owner: textdetox
+  name: mt5-xl-detox-baseline
   kind: model
-  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct
+  url: https://huggingface.co/textdetox/mt5-xl-detox-baseline
   task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - mt5
+  - text2text-generation
+  - detoxification
+  - style_transfer
+  - en
+  - ar
+  license: mit
+  size: null
+  downloads: 24
+  likes: 2
+  created: '2024-04-26'
+  modified: '2024-10-14'
+  arxiv: null
+  owned: true
+  breadth: multilingual
+  language_count: 9
+  org: textdetox
+  tier: related
+  via_member: seid-muhie-yimam
+- id: Walelign/Amharic_STI_QA_Dataset
+  owner: Walelign
+  name: Amharic_STI_QA_Dataset
+  kind: dataset
+  url: https://huggingface.co/datasets/Walelign/Amharic_STI_QA_Dataset
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - medical
+  - healthcare
+  - amharic-nlp
+  - low-resource-languages
+  license: cc-by-nc-4.0
+  size: 1K<n<10K
+  downloads: 24
+  likes: 0
+  created: '2026-04-14'
+  modified: '2026-04-14'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  tier: member
+  member: walelign-tewabe-sewunetie
+- id: Atnafu/amharic_xlmr_large
+  owner: Atnafu
+  name: amharic_xlmr_large
+  kind: model
+  url: https://huggingface.co/Atnafu/amharic_xlmr_large
+  task: fill-mask
   focus: models
   languages: []
   topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
+  - xlm-roberta
+  - fill-mask
+  - generated_from_trainer
   - endpoints_compatible
-  license: null
+  license: mit
   size: null
-  downloads: 9
-  likes: 0
-  created: '2025-12-06'
-  modified: '2025-12-06'
-  arxiv: '1910.09700'
+  downloads: 22
+  likes: 1
+  created: '2023-06-16'
+  modified: '2023-06-16'
+  arxiv: null
   owned: true
   breadth: focused
   language_count: 0
-  org: afrisynt
-  tier: related
-  via_member: israel-abebe-azime
-- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it_0.5be_4batch
-  owner: afrisynt
-  name: amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it_0.5be_4batch
+  tier: member
+  member: atnafu-lambebo-tonja
+- id: israel/AmharicASR
+  owner: israel
+  name: AmharicASR
+  kind: dataset
+  url: https://huggingface.co/datasets/israel/AmharicASR
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: n<1K
+  downloads: 22
+  likes: 0
+  created: '2024-05-06'
+  modified: '2024-05-06'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: uhhlt/amharic-hate-speech
+  owner: uhhlt
+  name: amharic-hate-speech
   kind: model
-  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it_0.5be_4batch
+  url: https://huggingface.co/uhhlt/amharic-hate-speech
+  task: text-classification
+  focus: applications
+  languages: []
+  topics:
+  - roberta
+  - text-classification
+  - generated_from_trainer
+  - text-embeddings-inference
+  - endpoints_compatible
+  license: mit
+  size: null
+  downloads: 21
+  likes: 0
+  created: '2024-07-20'
+  modified: '2024-07-20'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: uhhlt
+  team: uhhlt
+  tier: ethionlp
+  member: seid-muhie-yimam
+- id: Walelign/Amharic_SRH_Dataset
+  owner: Walelign
+  name: Amharic_SRH_Dataset
+  kind: dataset
+  url: https://huggingface.co/datasets/Walelign/Amharic_SRH_Dataset
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: cc-by-nc-4.0
+  size: 1K<n<10K
+  downloads: 19
+  likes: 0
+  created: '2025-05-06'
+  modified: '2025-05-06'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: walelign-tewabe-sewunetie
+- id: israel/LLAMA-Walia-I
+  owner: israel
+  name: LLAMA-Walia-I
+  kind: model
+  url: https://huggingface.co/israel/LLAMA-Walia-I
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - llama
+  - text-generation
+  - en
+  - text-generation-inference
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 18
+  likes: 0
+  created: '2024-04-25'
+  modified: '2025-05-30'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  tier: member
+  member: israel-abebe-azime
+- id: masakhane/m2m100_418M_en_amh_rel
+  owner: masakhane
+  name: m2m100_418M_en_amh_rel
+  kind: model
+  url: https://huggingface.co/masakhane/m2m100_418M_en_amh_rel
+  task: null
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - m2m_100
+  - text2text-generation
+  - en
+  - endpoints_compatible
+  license: cc-by-nc-4.0
+  size: null
+  downloads: 17
+  likes: 1
+  created: '2022-08-25'
+  modified: '2022-09-24'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: masakhane/m2m100_418M_amh_en_rel
+  owner: masakhane
+  name: m2m100_418M_amh_en_rel
+  kind: model
+  url: https://huggingface.co/masakhane/m2m100_418M_amh_en_rel
+  task: null
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - m2m_100
+  - text2text-generation
+  - en
+  - endpoints_compatible
+  license: cc-by-nc-4.0
+  size: null
+  downloads: 14
+  likes: 1
+  created: '2022-08-25'
+  modified: '2022-09-24'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  org: masakhane
+  tier: related
+  via_member: atnafu-lambebo-tonja
+- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct_0.5be_4batch
+  owner: afrisynt
+  name: amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct_0.5be_4batch
+  kind: model
+  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct_0.5be_4batch
   task: text-generation
   focus: models
   languages: []
@@ -3073,7 +3027,7 @@ artifacts:
   - endpoints_compatible
   license: null
   size: null
-  downloads: 9
+  downloads: 14
   likes: 0
   created: '2025-12-09'
   modified: '2025-12-09'
@@ -3084,54 +3038,6 @@ artifacts:
   org: afrisynt
   tier: related
   via_member: israel-abebe-azime
-- id: israel/AmharicMaternalHealth
-  owner: israel
-  name: AmharicMaternalHealth
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicMaternalHealth
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: n<1K
-  downloads: 9
-  likes: 0
-  created: '2025-12-08'
-  modified: '2026-03-28'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-eng
-  owner: israel
-  name: AmharicStoryQA_Llama-3.1-8B-Instruct-llama-eng
-  kind: model
-  url: https://huggingface.co/israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-eng
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 9
-  likes: 0
-  created: '2025-11-23'
-  modified: '2025-12-14'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
 - id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct_0.5be_4batch
   owner: afrisynt
   name: amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct_0.5be_4batch
@@ -3149,38 +3055,10 @@ artifacts:
   - endpoints_compatible
   license: null
   size: null
-  downloads: 8
+  downloads: 14
   likes: 0
   created: '2025-12-09'
   modified: '2025-12-09'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: afrisynt
-  tier: related
-  via_member: israel-abebe-azime
-- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it
-  owner: afrisynt
-  name: amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it
-  kind: model
-  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 8
-  likes: 0
-  created: '2025-12-06'
-  modified: '2025-12-06'
   arxiv: '1910.09700'
   owned: true
   breadth: focused
@@ -3205,7 +3083,7 @@ artifacts:
   - endpoints_compatible
   license: null
   size: null
-  downloads: 8
+  downloads: 14
   likes: 0
   created: '2025-12-06'
   modified: '2025-12-06'
@@ -3216,83 +3094,6 @@ artifacts:
   org: afrisynt
   tier: related
   via_member: israel-abebe-azime
-- id: israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-amh
-  owner: israel
-  name: AmharicStoryQA_Llama-3.1-8B-Instruct-llama-amh
-  kind: model
-  url: https://huggingface.co/israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-amh
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 8
-  likes: 0
-  created: '2025-11-23'
-  modified: '2025-12-14'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: israel/AmharicZefen
-  owner: israel
-  name: AmharicZefen
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicZefen
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: n<1K
-  downloads: 7
-  likes: 1
-  created: '2024-01-16'
-  modified: '2024-01-16'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: israel-abebe-azime
-- id: EthioNLP/ethionlp_mt5_small
-  owner: EthioNLP
-  name: ethionlp_mt5_small
-  kind: model
-  url: https://huggingface.co/EthioNLP/ethionlp_mt5_small
-  task: null
-  focus: models
-  languages:
-  - Amharic
-  - Tigrinya
-  - Somali
-  - Afaan Oromo
-  - Ge'ez
-  topics:
-  - t5
-  - text2text-generation
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 7
-  likes: 0
-  created: '2024-02-20'
-  modified: '2024-04-03'
-  arxiv: '2403.13737'
-  owned: true
-  breadth: focused
-  language_count: 6
-  team: ethionlp
-  tier: ethionlp
 - id: Walelign/amharic-asr-dataset
   owner: Walelign
   name: amharic-asr-dataset
@@ -3304,7 +3105,7 @@ artifacts:
   topics: []
   license: null
   size: null
-  downloads: 7
+  downloads: 12
   likes: 0
   created: '2026-08-17'
   modified: '2026-08-17'
@@ -3314,62 +3115,6 @@ artifacts:
   language_count: 0
   tier: member
   member: walelign-tewabe-sewunetie
-- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct_0.5be_4batch
-  owner: afrisynt
-  name: amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct_0.5be_4batch
-  kind: model
-  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct_0.5be_4batch
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 7
-  likes: 0
-  created: '2025-12-09'
-  modified: '2025-12-09'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: afrisynt
-  tier: related
-  via_member: israel-abebe-azime
-- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it_o.5be_4batch
-  owner: afrisynt
-  name: amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it_o.5be_4batch
-  kind: model
-  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it_o.5be_4batch
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 7
-  likes: 0
-  created: '2025-12-09'
-  modified: '2025-12-09'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: afrisynt
-  tier: related
-  via_member: israel-abebe-azime
 - id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it
   owner: afrisynt
   name: amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it
@@ -3387,7 +3132,7 @@ artifacts:
   - endpoints_compatible
   license: null
   size: null
-  downloads: 7
+  downloads: 12
   likes: 0
   created: '2025-12-06'
   modified: '2025-12-06'
@@ -3415,7 +3160,7 @@ artifacts:
   - endpoints_compatible
   license: null
   size: null
-  downloads: 7
+  downloads: 12
   likes: 0
   created: '2025-12-09'
   modified: '2025-12-09'
@@ -3426,32 +3171,386 @@ artifacts:
   org: afrisynt
   tier: related
   via_member: israel-abebe-azime
-- id: israel/AmharicSpellCheck
-  owner: israel
-  name: AmharicSpellCheck
-  kind: dataset
-  url: https://huggingface.co/datasets/israel/AmharicSpellCheck
-  task: null
-  focus: data
+- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it_o.5be_4batch
+  owner: afrisynt
+  name: amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it_o.5be_4batch
+  kind: model
+  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it_o.5be_4batch
+  task: text-generation
+  focus: models
   languages: []
-  topics: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
   license: null
-  size: 10K<n<100K
-  downloads: 7
+  size: null
+  downloads: 11
   likes: 0
-  created: '2024-01-11'
-  modified: '2024-01-11'
-  arxiv: null
+  created: '2025-12-09'
+  modified: '2025-12-09'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: afrisynt
+  tier: related
+  via_member: israel-abebe-azime
+- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it_0.5be_4batch
+  owner: afrisynt
+  name: amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it_0.5be_4batch
+  kind: model
+  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-3-27b-it_0.5be_4batch
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 11
+  likes: 0
+  created: '2025-12-09'
+  modified: '2025-12-09'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: afrisynt
+  tier: related
+  via_member: israel-abebe-azime
+- id: EthioNLP/ethionlp_mt5_small
+  owner: EthioNLP
+  name: ethionlp_mt5_small
+  kind: model
+  url: https://huggingface.co/EthioNLP/ethionlp_mt5_small
+  task: null
+  focus: models
+  languages:
+  - Amharic
+  - Tigrinya
+  - Somali
+  - Afaan Oromo
+  - Ge'ez
+  topics:
+  - t5
+  - text2text-generation
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 10
+  likes: 0
+  created: '2024-02-20'
+  modified: '2024-04-03'
+  arxiv: '2403.13737'
+  owned: true
+  breadth: focused
+  language_count: 6
+  team: ethionlp
+  tier: ethionlp
+- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct
+  owner: afrisynt
+  name: amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct
+  kind: model
+  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3-70B-Instruct
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 10
+  likes: 0
+  created: '2025-12-06'
+  modified: '2025-12-06'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: afrisynt
+  tier: related
+  via_member: israel-abebe-azime
+- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it
+  owner: afrisynt
+  name: amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it
+  kind: model
+  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rgemma-2-2b-it
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 10
+  likes: 0
+  created: '2025-12-06'
+  modified: '2025-12-06'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: afrisynt
+  tier: related
+  via_member: israel-abebe-azime
+- id: israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-eng
+  owner: israel
+  name: AmharicStoryQA_Llama-3.1-8B-Instruct-llama-eng
+  kind: model
+  url: https://huggingface.co/israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-eng
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 10
+  likes: 0
+  created: '2025-11-23'
+  modified: '2025-12-14'
+  arxiv: '1910.09700'
   owned: true
   breadth: focused
   language_count: 0
   tier: member
   member: israel-abebe-azime
-- id: Hellina/eng2geez_amh_h_only_transformer
-  owner: Hellina
-  name: eng2geez_amh_h_only_transformer
+- id: AiHub4MSRH-Hash/Gemma_3_4B
+  owner: AiHub4MSRH-Hash
+  name: Gemma_3_4B
   kind: model
-  url: https://huggingface.co/Hellina/eng2geez_amh_h_only_transformer
+  url: https://huggingface.co/AiHub4MSRH-Hash/Gemma_3_4B
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - peft
+  - medical
+  - amharic
+  - english
+  - question-answering
+  - lora
+  license: gemma
+  size: null
+  downloads: 9
+  likes: 0
+  created: '2026-08-05'
+  modified: '2026-08-05'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 2
+  org: AiHub4MSRH-Hash
+  tier: related
+  via_member: walelign-tewabe-sewunetie
+- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct
+  owner: afrisynt
+  name: amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct
+  kind: model
+  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 9
+  likes: 0
+  created: '2025-12-06'
+  modified: '2025-12-06'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: afrisynt
+  tier: related
+  via_member: israel-abebe-azime
+- id: ethiospeech01/whisper-fullft-v3-ethiopian
+  owner: ethiospeech01
+  name: whisper-fullft-v3-ethiopian
+  kind: model
+  url: https://huggingface.co/ethiospeech01/whisper-fullft-v3-ethiopian
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - whisper
+  license: null
+  size: null
+  downloads: 9
+  likes: 0
+  created: '2026-07-24'
+  modified: '2026-07-24'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  org: ethiospeech01
+  team: ethiospeech
+  tier: ethionlp
+  member: seid-muhie-yimam
+- id: mogesa/Roberta-amharic-news-sentence-transformer
+  owner: mogesa
+  name: Roberta-amharic-news-sentence-transformer
+  kind: model
+  url: https://huggingface.co/mogesa/Roberta-amharic-news-sentence-transformer
+  task: sentence-similarity
+  focus: models
+  languages: []
+  topics:
+  - sentence-transformers
+  - xlm-roberta
+  - sentence-similarity
+  - feature-extraction
+  - generated_from_trainer
+  - text-embeddings-inference
+  license: null
+  size: null
+  downloads: 9
+  likes: 0
+  created: '2025-04-26'
+  modified: '2025-04-26'
+  arxiv: '1908.10084'
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: moges-ahmed-mehamed
+- id: Mesay/amharic-fake-news-detection-mBERT
+  owner: Mesay
+  name: amharic-fake-news-detection-mBERT
+  kind: model
+  url: https://huggingface.co/Mesay/amharic-fake-news-detection-mBERT
+  task: text-classification
+  focus: applications
+  languages: []
+  topics:
+  - bert
+  - text-classification
+  - text-embeddings-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 8
+  likes: 1
+  created: '2023-04-30'
+  modified: '2023-04-30'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: mesay-gemeda-yigezu
+- id: Atnafu/eng_amh_unnormalized-nllb_600M_eng2geez-un
+  owner: Atnafu
+  name: eng_amh_unnormalized-nllb_600M_eng2geez-un
+  kind: model
+  url: https://huggingface.co/Atnafu/eng_amh_unnormalized-nllb_600M_eng2geez-un
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - m2m_100
+  - text2text-generation
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 8
+  likes: 0
+  created: '2025-05-02'
+  modified: '2025-05-02'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: atnafu-lambebo-tonja
+- id: israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-amh
+  owner: israel
+  name: AmharicStoryQA_Llama-3.1-8B-Instruct-llama-amh
+  kind: model
+  url: https://huggingface.co/israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-amh
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 7
+  likes: 0
+  created: '2025-11-23'
+  modified: '2025-12-14'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: redietmolla/amharic_qa_fine_tuned_llama_model
+  owner: redietmolla
+  name: amharic_qa_fine_tuned_llama_model
+  kind: model
+  url: https://huggingface.co/redietmolla/amharic_qa_fine_tuned_llama_model
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - peft
+  - llama
+  license: null
+  size: null
+  downloads: 7
+  likes: 0
+  created: '2024-09-19'
+  modified: '2024-09-19'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: related
+  via_member: rediet-molla
+- id: Tadesse/English-Amharic-MT-UnNorm
+  owner: Tadesse
+  name: English-Amharic-MT-UnNorm
+  kind: model
+  url: https://huggingface.co/Tadesse/English-Amharic-MT-UnNorm
   task: null
   focus: models
   languages: []
@@ -3460,14 +3559,91 @@ artifacts:
   size: null
   downloads: 6
   likes: 0
-  created: '2025-06-22'
-  modified: '2025-06-22'
+  created: '2025-02-14'
+  modified: '2025-02-18'
   arxiv: null
   owned: true
   breadth: focused
   language_count: 0
   tier: member
-  member: hellina-hailu-nigatu
+  member: tadesse-destaw-belay
+- id: abenezer444/amharic_wav2vec2
+  owner: abenezer444
+  name: amharic_wav2vec2
+  kind: model
+  url: https://huggingface.co/abenezer444/amharic_wav2vec2
+  task: automatic-speech-recognition
+  focus: applications
+  languages: []
+  topics:
+  - tensorboard
+  - wav2vec2
+  - automatic-speech-recognition
+  - generated_from_trainer
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 6
+  likes: 0
+  created: '2025-03-08'
+  modified: '2025-03-08'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: related
+  via_member: abenezer-melaku
+- id: israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-all
+  owner: israel
+  name: AmharicStoryQA_Llama-3.1-8B-Instruct-llama-all
+  kind: model
+  url: https://huggingface.co/israel/AmharicStoryQA_Llama-3.1-8B-Instruct-llama-all
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - llama
+  - text-generation
+  - llama-factory
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 6
+  likes: 0
+  created: '2025-11-21'
+  modified: '2025-12-14'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: israel-abebe-azime
+- id: Atnafu/nllb_600M_eng2geez-un
+  owner: Atnafu
+  name: nllb_600M_eng2geez-un
+  kind: model
+  url: https://huggingface.co/Atnafu/nllb_600M_eng2geez-un
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - m2m_100
+  - text2text-generation
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 5
+  likes: 0
+  created: '2025-05-02'
+  modified: '2025-05-02'
+  arxiv: '1910.09700'
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: atnafu-lambebo-tonja
 - id: Hellina/eng2geez_amh_hsl_transformer
   owner: Hellina
   name: eng2geez_amh_hsl_transformer
@@ -3479,28 +3655,7 @@ artifacts:
   topics: []
   license: null
   size: null
-  downloads: 6
-  likes: 0
-  created: '2025-06-22'
-  modified: '2025-06-22'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: member
-  member: hellina-hailu-nigatu
-- id: Hellina/eng2geez_amh_no_norm_transformer
-  owner: Hellina
-  name: eng2geez_amh_no_norm_transformer
-  kind: model
-  url: https://huggingface.co/Hellina/eng2geez_amh_no_norm_transformer
-  task: null
-  focus: models
-  languages: []
-  topics: []
-  license: null
-  size: null
-  downloads: 6
+  downloads: 4
   likes: 0
   created: '2025-06-22'
   modified: '2025-06-22'
@@ -3521,7 +3676,7 @@ artifacts:
   topics: []
   license: null
   size: null
-  downloads: 6
+  downloads: 4
   likes: 0
   created: '2025-06-22'
   modified: '2025-06-22'
@@ -3543,7 +3698,7 @@ artifacts:
   - transformer
   license: null
   size: null
-  downloads: 6
+  downloads: 4
   likes: 0
   created: '2025-02-14'
   modified: '2025-02-14'
@@ -3553,110 +3708,6 @@ artifacts:
   language_count: 0
   tier: member
   member: tadesse-destaw-belay
-- id: afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct
-  owner: afrisynt
-  name: amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct
-  kind: model
-  url: https://huggingface.co/afrisynt/amharic_llama3-dpo-dpo_afridpo_main_rLlama-3.2-1B-Instruct
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - llama
-  - text-generation
-  - llama-factory
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 6
-  likes: 0
-  created: '2025-12-06'
-  modified: '2025-12-06'
-  arxiv: '1910.09700'
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: afrisynt
-  tier: related
-  via_member: israel-abebe-azime
-- id: redietmolla/amharic_qa_fine_tuned_llama_model
-  owner: redietmolla
-  name: amharic_qa_fine_tuned_llama_model
-  kind: model
-  url: https://huggingface.co/redietmolla/amharic_qa_fine_tuned_llama_model
-  task: null
-  focus: models
-  languages: []
-  topics:
-  - peft
-  - llama
-  license: null
-  size: null
-  downloads: 6
-  likes: 0
-  created: '2024-09-19'
-  modified: '2024-09-19'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: related
-  via_member: rediet-molla
-- id: AiHub4MSRH-Hash/Gemma_3_4B
-  owner: AiHub4MSRH-Hash
-  name: Gemma_3_4B
-  kind: model
-  url: https://huggingface.co/AiHub4MSRH-Hash/Gemma_3_4B
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - peft
-  - medical
-  - amharic
-  - english
-  - question-answering
-  - lora
-  license: gemma
-  size: null
-  downloads: 5
-  likes: 0
-  created: '2026-08-05'
-  modified: '2026-08-05'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 2
-  org: AiHub4MSRH-Hash
-  tier: related
-  via_member: walelign-tewabe-sewunetie
-- id: ethiospeech01/whisper-fullft-v3-ethiopian
-  owner: ethiospeech01
-  name: whisper-fullft-v3-ethiopian
-  kind: model
-  url: https://huggingface.co/ethiospeech01/whisper-fullft-v3-ethiopian
-  task: null
-  focus: models
-  languages: []
-  topics:
-  - whisper
-  license: null
-  size: null
-  downloads: 4
-  likes: 0
-  created: '2026-07-24'
-  modified: '2026-07-24'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  org: ethiospeech01
-  team: ethiospeech
-  tier: ethionlp
-  member: seid-muhie-yimam
 - id: ethiospeech01/whisper-lora-v3-ethiopian
   owner: ethiospeech01
   name: whisper-lora-v3-ethiopian
@@ -3670,7 +3721,7 @@ artifacts:
   - lora
   license: null
   size: null
-  downloads: 4
+  downloads: 3
   likes: 0
   created: '2026-07-24'
   modified: '2026-07-24'
@@ -3682,6 +3733,70 @@ artifacts:
   team: ethiospeech
   tier: ethionlp
   member: seid-muhie-yimam
+- id: Hellina/eng2geez_amh_h_only_transformer
+  owner: Hellina
+  name: eng2geez_amh_h_only_transformer
+  kind: model
+  url: https://huggingface.co/Hellina/eng2geez_amh_h_only_transformer
+  task: null
+  focus: models
+  languages: []
+  topics: []
+  license: null
+  size: null
+  downloads: 2
+  likes: 0
+  created: '2025-06-22'
+  modified: '2025-06-22'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: hellina-hailu-nigatu
+- id: Hellina/eng2geez_amh_no_norm_transformer
+  owner: Hellina
+  name: eng2geez_amh_no_norm_transformer
+  kind: model
+  url: https://huggingface.co/Hellina/eng2geez_amh_no_norm_transformer
+  task: null
+  focus: models
+  languages: []
+  topics: []
+  license: null
+  size: null
+  downloads: 2
+  likes: 0
+  created: '2025-06-22'
+  modified: '2025-06-22'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: hellina-hailu-nigatu
+- id: Tadesse/English-Amharic-MT-Norm_TD
+  owner: Tadesse
+  name: English-Amharic-MT-Norm_TD
+  kind: model
+  url: https://huggingface.co/Tadesse/English-Amharic-MT-Norm_TD
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - transformer
+  license: null
+  size: null
+  downloads: 2
+  likes: 0
+  created: '2025-02-21'
+  modified: '2025-02-21'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: member
+  member: tadesse-destaw-belay
 - id: masakhane/africomet-qe-stl
   owner: masakhane
   name: africomet-qe-stl
@@ -3884,7 +3999,7 @@ artifacts:
   license: null
   size: null
   downloads: 0
-  likes: 1
+  likes: 2
   created: '2023-05-23'
   modified: '2023-06-13'
   arxiv: null
@@ -3893,6 +4008,52 @@ artifacts:
   language_count: 6
   team: ethionlp
   tier: ethionlp
+- id: israel/AmhWordPieceTokenizer
+  owner: israel
+  name: AmhWordPieceTokenizer
+  kind: model
+  url: https://huggingface.co/israel/AmhWordPieceTokenizer
+  task: null
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - Amharic
+  - Word Piece Tokenizer
+  - Tokenizer
+  license: cc-by-4.0
+  size: null
+  downloads: 0
+  likes: 1
+  created: '2022-10-17'
+  modified: '2022-10-17'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 1
+  tier: member
+  member: israel-abebe-azime
+- id: yosiasz/amharic
+  owner: yosiasz
+  name: amharic
+  kind: model
+  url: https://huggingface.co/yosiasz/amharic
+  task: null
+  focus: models
+  languages: []
+  topics: []
+  license: null
+  size: null
+  downloads: 0
+  likes: 1
+  created: '2022-03-02'
+  modified: '2021-02-19'
+  arxiv: null
+  owned: true
+  breadth: focused
+  language_count: 0
+  tier: related
+  via_member: tito
 - id: EthioNLP/Amharic-LLAMA-MT
   owner: EthioNLP
   name: Amharic-LLAMA-MT
@@ -4007,31 +4168,6 @@ artifacts:
   language_count: 0
   tier: member
   member: walelign-tewabe-sewunetie
-- id: israel/AmhWordPieceTokenizer
-  owner: israel
-  name: AmhWordPieceTokenizer
-  kind: model
-  url: https://huggingface.co/israel/AmhWordPieceTokenizer
-  task: null
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - Amharic
-  - Word Piece Tokenizer
-  - Tokenizer
-  license: cc-by-4.0
-  size: null
-  downloads: 0
-  likes: 0
-  created: '2022-10-17'
-  modified: '2022-10-17'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 1
-  tier: member
-  member: israel-abebe-azime
 - id: mogesa/amharic_summ_model
   owner: mogesa
   name: amharic_summ_model
@@ -4100,27 +4236,6 @@ artifacts:
   language_count: 2
   tier: member
   member: yonas-chanie
-- id: yosiasz/amharic
-  owner: yosiasz
-  name: amharic
-  kind: model
-  url: https://huggingface.co/yosiasz/amharic
-  task: null
-  focus: models
-  languages: []
-  topics: []
-  license: null
-  size: null
-  downloads: 0
-  likes: 0
-  created: '2022-03-02'
-  modified: '2021-02-19'
-  arxiv: null
-  owned: true
-  breadth: focused
-  language_count: 0
-  tier: related
-  via_member: tito
 related:
 - id: agkphysics/wav2vec2-large-xlsr-53-amharic
   owner: agkphysics
@@ -4139,14 +4254,313 @@ related:
   - endpoints_compatible
   license: mit
   size: null
-  downloads: 69721
-  likes: 5
+  downloads: 9108
+  likes: 7
   created: '2023-05-18'
   modified: '2023-08-31'
   arxiv: null
   owned: false
   breadth: focused
   language_count: 1
+- id: abdukuzi45/amharic-english-cpt-clean-aligned-packed8192-20261109-v2
+  owner: abdukuzi45
+  name: amharic-english-cpt-clean-aligned-packed8192-20261109-v2
+  kind: dataset
+  url: https://huggingface.co/datasets/abdukuzi45/amharic-english-cpt-clean-aligned-packed8192-20261109-v2
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics:
+  - tokenized
+  - amharic
+  - english
+  - parquet
+  - continued-pretraining
+  license: null
+  size: 100K<n<1M
+  downloads: 6290
+  likes: 0
+  created: '2026-11-09'
+  modified: '2026-11-14'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 2
+- id: 1921guddi/ethiopian-traffic-sign-yolo11
+  owner: 1921guddi
+  name: ethiopian-traffic-sign-yolo11
+  kind: model
+  url: https://huggingface.co/1921guddi/ethiopian-traffic-sign-yolo11
+  task: text-to-speech
+  focus: models
+  languages: []
+  topics:
+  - ultralytics
+  - onnx
+  - yolo11
+  - object-detection
+  - traffic-signs
+  - ethiopia
+  license: agpl-3.0
+  size: null
+  downloads: 6240
+  likes: 0
+  created: '2026-12-07'
+  modified: '2026-12-24'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: 1921guddi/GB-ethiopian-traffic-sign-yolo11
+  owner: 1921guddi
+  name: GB-ethiopian-traffic-sign-yolo11
+  kind: model
+  url: https://huggingface.co/1921guddi/GB-ethiopian-traffic-sign-yolo11
+  task: text-to-speech
+  focus: models
+  languages: []
+  topics:
+  - ultralytics
+  - onnx
+  - yolo11
+  - object-detection
+  - traffic-signs
+  - ethiopia
+  license: agpl-3.0
+  size: null
+  downloads: 3219
+  likes: 0
+  created: '2026-12-15'
+  modified: '2026-12-18'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: snapwre/hohe-asr-amharic
+  owner: snapwre
+  name: hohe-asr-amharic
+  kind: model
+  url: https://huggingface.co/snapwre/hohe-asr-amharic
+  task: automatic-speech-recognition
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - wav2vec2-bert
+  - automatic-speech-recognition
+  - amharic
+  - ethiopia
+  - speech-recognition
+  - ctc
+  license: cc-by-4.0
+  size: null
+  downloads: 2995
+  likes: 9
+  created: '2026-09-20'
+  modified: '2026-10-05'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 2
+- id: abdukuzi45/Kuzi-Qwen3.5-4B-Amharic-SFT-16K-Step6000-GGUF
+  owner: abdukuzi45
+  name: Kuzi-Qwen3.5-4B-Amharic-SFT-16K-Step6000-GGUF
+  kind: model
+  url: https://huggingface.co/abdukuzi45/Kuzi-Qwen3.5-4B-Amharic-SFT-16K-Step6000-GGUF
+  task: image-text-to-text
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - gguf
+  - qwen3_5
+  - amharic
+  - multimodal
+  - image-text-to-text
+  - en
+  license: apache-2.0
+  size: null
+  downloads: 2670
+  likes: 0
+  created: '2026-12-17'
+  modified: '2026-12-17'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 2
+- id: abdukuzi45/Qwen3.5-amharic-4b-thinking-GGUF
+  owner: abdukuzi45
+  name: Qwen3.5-amharic-4b-thinking-GGUF
+  kind: model
+  url: https://huggingface.co/abdukuzi45/Qwen3.5-amharic-4b-thinking-GGUF
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - llama.cpp
+  - gguf
+  - qwen3.5
+  - amharic
+  - multimodal
+  - vision
+  license: apache-2.0
+  size: null
+  downloads: 2597
+  likes: 0
+  created: '2026-09-06'
+  modified: '2026-12-25'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: badrex/Ethio-ASR-amharic
+  owner: badrex
+  name: Ethio-ASR-amharic
+  kind: model
+  url: https://huggingface.co/badrex/Ethio-ASR-amharic
+  task: automatic-speech-recognition
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - wav2vec2-bert
+  - automatic-speech-recognition
+  - amharic
+  - endpoints_compatible
+  license: cc-by-4.0
+  size: null
+  downloads: 2051
+  likes: 2
+  created: '2026-03-24'
+  modified: '2026-04-04'
+  arxiv: '2603.23654'
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: badrex/ethiopian-speech-flat
+  owner: badrex
+  name: ethiopian-speech-flat
+  kind: dataset
+  url: https://huggingface.co/datasets/badrex/ethiopian-speech-flat
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  - Afaan Oromo
+  - Tigrinya
+  topics: []
+  license: cc-by-4.0
+  size: 100K<n<1M
+  downloads: 1981
+  likes: 2
+  created: '2025-11-12'
+  modified: '2026-01-25'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 3
+- id: OCR-Ethiopic/HHD-Ethiopic
+  owner: OCR-Ethiopic
+  name: HHD-Ethiopic
+  kind: dataset
+  url: https://huggingface.co/datasets/OCR-Ethiopic/HHD-Ethiopic
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: cc-by-4.0
+  size: null
+  downloads: 1689
+  likes: 1
+  created: '2023-05-22'
+  modified: '2025-05-29'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: Nexuss0781/Ethiopian-Student-Curriculem
+  owner: Nexuss0781
+  name: Ethiopian-Student-Curriculem
+  kind: dataset
+  url: https://huggingface.co/datasets/Nexuss0781/Ethiopian-Student-Curriculem
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 1K<n<10K
+  downloads: 1611
+  likes: 0
+  created: '2026-11-04'
+  modified: '2026-11-16'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: mradermacher/AmharicNewsNonCleaned-GGUF
+  owner: mradermacher
+  name: AmharicNewsNonCleaned-GGUF
+  kind: model
+  url: https://huggingface.co/mradermacher/AmharicNewsNonCleaned-GGUF
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - gguf
+  - generated_from_trainer
+  - en
+  - endpoints_compatible
+  - feature-extraction
+  license: mit
+  size: null
+  downloads: 1498
+  likes: 0
+  created: '2024-12-28'
+  modified: '2026-12-04'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: DevnilMaster1/Handwritten-Amharic-character-Dataset
+  owner: DevnilMaster1
+  name: Handwritten-Amharic-character-Dataset
+  kind: dataset
+  url: https://huggingface.co/datasets/DevnilMaster1/Handwritten-Amharic-character-Dataset
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 1484
+  likes: 0
+  created: '2026-05-03'
+  modified: '2026-05-04'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: Ousmanseidaragaw/amharic-afroxlmr-absa
+  owner: Ousmanseidaragaw
+  name: amharic-afroxlmr-absa
+  kind: model
+  url: https://huggingface.co/Ousmanseidaragaw/amharic-afroxlmr-absa
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - xlm-roberta
+  license: null
+  size: null
+  downloads: 1306
+  likes: 0
+  created: '2026-12-10'
+  modified: '2027-01-01'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
 - id: snapwre/amharic-speech
   owner: snapwre
   name: amharic-speech
@@ -4163,7 +4577,7 @@ related:
   - crowdsourced
   license: cc-by-4.0
   size: 10K<n<100K
-  downloads: 1202
+  downloads: 1288
   likes: 25
   created: '2026-08-25'
   modified: '2026-08-31'
@@ -4188,7 +4602,7 @@ related:
   - obliteratus
   license: apache-2.0
   size: null
-  downloads: 995
+  downloads: 1198
   likes: 1
   created: '2026-10-14'
   modified: '2026-10-14'
@@ -4196,289 +4610,52 @@ related:
   owned: false
   breadth: focused
   language_count: 1
-- id: snapwre/hohe-asr-amharic
-  owner: snapwre
-  name: hohe-asr-amharic
-  kind: model
-  url: https://huggingface.co/snapwre/hohe-asr-amharic
-  task: automatic-speech-recognition
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - wav2vec2-bert
-  - automatic-speech-recognition
-  - amharic
-  - ethiopia
-  - speech-recognition
-  - ctc
-  license: cc-by-4.0
-  size: null
-  downloads: 928
-  likes: 4
-  created: '2026-09-20'
-  modified: '2026-10-05'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 2
-- id: badrex/Ethio-ASR-amharic
-  owner: badrex
-  name: Ethio-ASR-amharic
-  kind: model
-  url: https://huggingface.co/badrex/Ethio-ASR-amharic
-  task: automatic-speech-recognition
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - wav2vec2-bert
-  - automatic-speech-recognition
-  - amharic
-  - endpoints_compatible
-  license: cc-by-4.0
-  size: null
-  downloads: 808
-  likes: 2
-  created: '2026-03-24'
-  modified: '2026-04-04'
-  arxiv: '2603.23654'
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: rasyosef/Llama-3.2-1B-Amharic-Instruct
-  owner: rasyosef
-  name: Llama-3.2-1B-Amharic-Instruct
-  kind: model
-  url: https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic-Instruct
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - llama
-  - text-generation
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 733
-  likes: 0
-  created: '2024-11-04'
-  modified: '2024-11-04'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: geezyforeezy/Qwen3.8-9B-heretic-uncensored-4bit-MTPLX
-  owner: geezyforeezy
-  name: Qwen3.8-9B-heretic-uncensored-4bit-MTPLX
-  kind: model
-  url: https://huggingface.co/geezyforeezy/Qwen3.8-9B-heretic-uncensored-4bit-MTPLX
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - mlx
-  - qwen3_5
-  - apple-silicon
-  - mtplx
-  - speculative-decoding
-  - mtp
-  license: apache-2.0
-  size: null
-  downloads: 656
-  likes: 0
-  created: '2026-10-14'
-  modified: '2026-10-14'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 3
-- id: addisai/amharic-tts-benchmark
-  owner: addisai
-  name: amharic-tts-benchmark
-  kind: dataset
-  url: https://huggingface.co/datasets/addisai/amharic-tts-benchmark
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics:
-  - benchmark
-  - amharic
-  - evaluation
-  - speech-synthesis
-  license: other
-  size: n<1K
-  downloads: 601
-  likes: 0
-  created: '2026-08-18'
-  modified: '2026-08-18'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: rasyosef/Llama-3.2-1B-Amharic
-  owner: rasyosef
-  name: Llama-3.2-1B-Amharic
-  kind: model
-  url: https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - llama
-  - text-generation
-  - conversational
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 578
-  likes: 0
-  created: '2024-11-04'
-  modified: '2024-11-04'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: kal11/amharic-captions-model
-  owner: kal11
-  name: amharic-captions-model
-  kind: model
-  url: https://huggingface.co/kal11/amharic-captions-model
-  task: null
-  focus: models
-  languages: []
-  topics: []
-  license: null
-  size: null
-  downloads: 556
-  likes: 0
-  created: '2026-09-26'
-  modified: '2026-09-26'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: badrex/ethiopian-speech-flat
-  owner: badrex
-  name: ethiopian-speech-flat
-  kind: dataset
-  url: https://huggingface.co/datasets/badrex/ethiopian-speech-flat
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Afaan Oromo
-  - Tigrinya
-  topics: []
-  license: cc-by-4.0
-  size: 100K<n<1M
-  downloads: 544
-  likes: 2
-  created: '2025-11-12'
-  modified: '2026-01-25'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 3
-- id: fgaim/tigrinya-abusive-language-detection
-  owner: fgaim
-  name: tigrinya-abusive-language-detection
-  kind: dataset
-  url: https://huggingface.co/datasets/fgaim/tigrinya-abusive-language-detection
-  task: null
-  focus: data
-  languages:
-  - Tigrinya
-  topics:
-  - tigrinya
-  - abusive-language-detection
-  - hate-speech-detection
-  - topic-classification
-  - sentiment-analysis
-  - low-resource
-  license: cc-by-4.0
-  size: null
-  downloads: 530
-  likes: 5
-  created: '2025-05-03'
-  modified: '2025-10-25'
-  arxiv: '2505.12116'
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: OCR-Ethiopic/HHD-Ethiopic
-  owner: OCR-Ethiopic
-  name: HHD-Ethiopic
-  kind: dataset
-  url: https://huggingface.co/datasets/OCR-Ethiopic/HHD-Ethiopic
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: cc-by-4.0
-  size: null
-  downloads: 497
-  likes: 1
-  created: '2023-05-22'
-  modified: '2025-05-29'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: Lab-et/omnivoice-amharic
-  owner: Lab-et
-  name: omnivoice-amharic
-  kind: model
-  url: https://huggingface.co/Lab-et/omnivoice-amharic
-  task: text-to-speech
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - omnivoice
-  - text-to-speech
-  - tts
-  - voice-cloning
-  - amharic
-  - discrete-diffusion
-  license: apache-2.0
-  size: null
-  downloads: 490
-  likes: 13
-  created: '2026-04-22'
-  modified: '2026-05-11'
-  arxiv: '2604.00688'
-  owned: false
-  breadth: focused
-  language_count: 3
-- id: mradermacher/gemma-3-4b-tigrinya-qa-i1-GGUF
+- id: mradermacher/qwen3.5-amharic-4b-thinking-GGUF
   owner: mradermacher
-  name: gemma-3-4b-tigrinya-qa-i1-GGUF
+  name: qwen3.5-amharic-4b-thinking-GGUF
   kind: model
-  url: https://huggingface.co/mradermacher/gemma-3-4b-tigrinya-qa-i1-GGUF
-  task: null
+  url: https://huggingface.co/mradermacher/qwen3.5-amharic-4b-thinking-GGUF
+  task: text-generation
   focus: models
-  languages:
-  - Tigrinya
+  languages: []
   topics:
   - gguf
-  - tigrinya
-  - gemma
-  - qa
-  - instruct
-  - low-resource
-  license: gemma
+  - qwen
+  - multimodal
+  - text-generation
+  - image-text-to-text
+  - multilingual
+  license: null
   size: null
-  downloads: 465
+  downloads: 1058
   likes: 0
-  created: '2025-07-24'
-  modified: '2025-12-18'
+  created: '2026-09-08'
+  modified: '2026-09-08'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: mradermacher/qwen3-VL-4B-geez-Base-GGUF
+  owner: mradermacher
+  name: qwen3-VL-4B-geez-Base-GGUF
+  kind: model
+  url: https://huggingface.co/mradermacher/qwen3-VL-4B-geez-Base-GGUF
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - gguf
+  - text-generation-inference
+  - unsloth
+  - qwen3_vl
+  - en
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 1057
+  likes: 0
+  created: '2026-01-12'
+  modified: '2026-11-01'
   arxiv: null
   owned: false
   breadth: focused
@@ -4501,7 +4678,7 @@ related:
   - call-center
   license: cc-by-4.0
   size: 100K<n<1M
-  downloads: 449
+  downloads: 919
   likes: 2
   created: '2026-10-04'
   modified: '2026-10-04'
@@ -4509,378 +4686,116 @@ related:
   owned: false
   breadth: focused
   language_count: 1
-- id: facebook/mms-tts-wal-script_ethiopic
-  owner: facebook
-  name: mms-tts-wal-script_ethiopic
-  kind: model
-  url: https://huggingface.co/facebook/mms-tts-wal-script_ethiopic
-  task: text-to-speech
-  focus: models
-  languages: []
-  topics:
-  - vits
-  - text-to-audio
-  - mms
-  - text-to-speech
-  - endpoints_compatible
-  license: cc-by-nc-4.0
-  size: null
-  downloads: 440
-  likes: 0
-  created: '2023-09-01'
-  modified: '2023-09-01'
-  arxiv: '2305.13516'
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: rasyosef/roberta-base-amharic
-  owner: rasyosef
-  name: roberta-base-amharic
-  kind: model
-  url: https://huggingface.co/rasyosef/roberta-base-amharic
-  task: fill-mask
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - xlm-roberta
-  - fill-mask
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 421
-  likes: 0
-  created: '2024-12-25'
-  modified: '2025-01-16'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: yordanoswuletaw/amharic-pretraining-corpus
-  owner: yordanoswuletaw
-  name: amharic-pretraining-corpus
-  kind: dataset
-  url: https://huggingface.co/datasets/yordanoswuletaw/amharic-pretraining-corpus
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: apache-2.0
-  size: 100M<n<1B
-  downloads: 417
-  likes: 4
-  created: '2025-02-19'
-  modified: '2025-03-11'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: abdukuzi45/amharic-cpt-with-english-replay-v1
-  owner: abdukuzi45
-  name: amharic-cpt-with-english-replay-v1
-  kind: dataset
-  url: https://huggingface.co/datasets/abdukuzi45/amharic-cpt-with-english-replay-v1
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 1M<n<10M
-  downloads: 413
-  likes: 0
-  created: '2026-10-10'
-  modified: '2026-10-10'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: mradermacher/gemma-3-4b-tigrinya-qa-GGUF
-  owner: mradermacher
-  name: gemma-3-4b-tigrinya-qa-GGUF
-  kind: model
-  url: https://huggingface.co/mradermacher/gemma-3-4b-tigrinya-qa-GGUF
-  task: null
-  focus: models
-  languages:
-  - Tigrinya
-  topics:
-  - gguf
-  - tigrinya
-  - gemma
-  - qa
-  - instruct
-  - low-resource
-  license: gemma
-  size: null
-  downloads: 402
-  likes: 0
-  created: '2025-07-24'
-  modified: '2025-07-24'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: Davlan/bert-base-multilingual-cased-finetuned-amharic
-  owner: Davlan
-  name: bert-base-multilingual-cased-finetuned-amharic
-  kind: model
-  url: https://huggingface.co/Davlan/bert-base-multilingual-cased-finetuned-amharic
-  task: fill-mask
-  focus: models
-  languages: []
-  topics:
-  - bert
-  - fill-mask
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 398
-  likes: 3
-  created: '2022-03-02'
-  modified: '2021-06-02'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: dice-research/amharic-property-retriever-afro-xlmr-base
-  owner: dice-research
-  name: amharic-property-retriever-afro-xlmr-base
-  kind: model
-  url: https://huggingface.co/dice-research/amharic-property-retriever-afro-xlmr-base
-  task: sentence-similarity
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - sentence-transformers
-  - xlm-roberta
-  - sentence-similarity
-  - feature-extraction
-  - dense
-  - generated_from_trainer
-  license: mit
-  size: null
-  downloads: 393
-  likes: 0
-  created: '2026-03-11'
-  modified: '2026-03-12'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: mradermacher/Gemma-3-27B-MeditronFO-Amharic-GGUF
-  owner: mradermacher
-  name: Gemma-3-27B-MeditronFO-Amharic-GGUF
-  kind: model
-  url: https://huggingface.co/mradermacher/Gemma-3-27B-MeditronFO-Amharic-GGUF
-  task: null
-  focus: models
-  languages: []
-  topics:
-  - gguf
-  - en
-  - endpoints_compatible
-  - conversational
-  license: null
-  size: null
-  downloads: 373
-  likes: 0
-  created: '2026-05-27'
-  modified: '2026-10-18'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: mradermacher/Llama-3.2-1B-Amharic-GGUF
-  owner: mradermacher
-  name: Llama-3.2-1B-Amharic-GGUF
-  kind: model
-  url: https://huggingface.co/mradermacher/Llama-3.2-1B-Amharic-GGUF
-  task: null
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - gguf
-  - endpoints_compatible
-  - conversational
-  license: null
-  size: null
-  downloads: 366
-  likes: 0
-  created: '2024-11-05'
-  modified: '2024-11-05'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: rasyosef/gpt2-medium-amharic-28k-512
-  owner: rasyosef
-  name: gpt2-medium-amharic-28k-512
-  kind: model
-  url: https://huggingface.co/rasyosef/gpt2-medium-amharic-28k-512
-  task: text-generation
-  focus: models
-  languages:
-  - Amharic
-  topics:
-  - tensorboard
-  - gpt2
-  - text-generation
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 363
-  likes: 0
-  created: '2024-07-21'
-  modified: '2024-10-04'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: abdukuzi45/amharic-cpt-packed-text-2048-v9
-  owner: abdukuzi45
-  name: amharic-cpt-packed-text-2048-v9
-  kind: dataset
-  url: https://huggingface.co/datasets/abdukuzi45/amharic-cpt-packed-text-2048-v9
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  - Tigrinya
-  - Afaan Oromo
-  - Somali
-  topics:
-  - amharic
-  - ethiopian-languages
-  - cpt
-  - continued-pretraining
-  - packed
-  - pretokenized
-  license: apache-2.0
-  size: 1M<n<10M
-  downloads: 358
-  likes: 0
-  created: '2026-10-10'
-  modified: '2026-10-10'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 7
-- id: badrex/ethiopian-speech
+- id: badrex/Ethio-ASR-tigrinya
   owner: badrex
-  name: ethiopian-speech
-  kind: dataset
-  url: https://huggingface.co/datasets/badrex/ethiopian-speech
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 10K<n<100K
-  downloads: 335
-  likes: 1
-  created: '2025-11-12'
-  modified: '2025-11-12'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: rasyosef/roberta-amharic-text-embedding-base
-  owner: rasyosef
-  name: roberta-amharic-text-embedding-base
+  name: Ethio-ASR-tigrinya
   kind: model
-  url: https://huggingface.co/rasyosef/roberta-amharic-text-embedding-base
-  task: sentence-similarity
-  focus: models
+  url: https://huggingface.co/badrex/Ethio-ASR-tigrinya
+  task: automatic-speech-recognition
+  focus: applications
   languages:
-  - Amharic
+  - Tigrinya
   topics:
-  - sentence-transformers
-  - xlm-roberta
-  - sentence-similarity
-  - feature-extraction
-  - generated_from_trainer
-  - model-index
-  license: apache-2.0
+  - wav2vec2-bert
+  - automatic-speech-recognition
+  - tigrinya
+  - endpoints_compatible
+  license: cc-by-4.0
   size: null
-  downloads: 330
-  likes: 0
-  created: '2025-01-04'
-  modified: '2025-06-11'
-  arxiv: '2505.19356'
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: mradermacher/amharic-get-tts-GGUF
-  owner: mradermacher
-  name: amharic-get-tts-GGUF
-  kind: model
-  url: https://huggingface.co/mradermacher/amharic-get-tts-GGUF
-  task: text-to-speech
-  focus: models
-  languages: []
-  topics:
-  - gguf
-  - tts
-  - text-to-speech
-  - orpheus
-  - snac
-  - amharic
-  license: null
-  size: null
-  downloads: 320
-  likes: 0
-  created: '2026-09-21'
-  modified: '2026-09-21'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: NaolBM/amharic-audio
-  owner: NaolBM
-  name: amharic-audio
-  kind: dataset
-  url: https://huggingface.co/datasets/NaolBM/amharic-audio
-  task: null
-  focus: data
-  languages:
-  - Amharic
-  topics: []
-  license: apache-2.0
-  size: 10K<n<100K
-  downloads: 316
+  downloads: 831
   likes: 1
-  created: '2026-03-04'
-  modified: '2026-03-04'
-  arxiv: null
+  created: '2026-03-24'
+  modified: '2026-04-04'
+  arxiv: '2603.23654'
   owned: false
   breadth: focused
   language_count: 1
-- id: leyu-amharic/leyu-amharic-gonder-dialect
-  owner: leyu-amharic
-  name: leyu-amharic-gonder-dialect
+- id: addisai/amharic-tts-benchmark
+  owner: addisai
+  name: amharic-tts-benchmark
   kind: dataset
-  url: https://huggingface.co/datasets/leyu-amharic/leyu-amharic-gonder-dialect
+  url: https://huggingface.co/datasets/addisai/amharic-tts-benchmark
   task: null
   focus: data
   languages:
   - Amharic
   topics:
+  - benchmark
   - amharic
-  - africa
-  - ethiopia
-  - dialect
+  - evaluation
+  - speech-synthesis
+  license: other
+  size: n<1K
+  downloads: 828
+  likes: 0
+  created: '2026-08-18'
+  modified: '2026-08-18'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: addisai/addis-scribe-tigrinya-streaming
+  owner: addisai
+  name: addis-scribe-tigrinya-streaming
+  kind: model
+  url: https://huggingface.co/addisai/addis-scribe-tigrinya-streaming
+  task: automatic-speech-recognition
+  focus: applications
+  languages:
+  - Tigrinya
+  topics:
+  - nemo
   - speech
   - asr
+  - tigrinya
+  - streaming
+  - realtime
+  license: other
+  size: null
+  downloads: 803
+  likes: 0
+  created: '2026-10-29'
+  modified: '2026-10-29'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: chappM/amharic-bdu-asr
+  owner: chappM
+  name: amharic-bdu-asr
+  kind: dataset
+  url: https://huggingface.co/datasets/chappM/amharic-bdu-asr
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
   license: cc-by-4.0
   size: 10K<n<100K
-  downloads: 316
-  likes: 1
-  created: '2026-08-05'
-  modified: '2026-08-05'
+  downloads: 756
+  likes: 3
+  created: '2026-03-06'
+  modified: '2026-03-06'
+  arxiv: '2503.18485'
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: SaarAI/waxal-amharic-autolabeled-v2
+  owner: SaarAI
+  name: waxal-amharic-autolabeled-v2
+  kind: dataset
+  url: https://huggingface.co/datasets/SaarAI/waxal-amharic-autolabeled-v2
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: cc-by-sa-4.0
+  size: 10K<n<100K
+  downloads: 721
+  likes: 0
+  created: '2026-11-15'
+  modified: '2026-11-15'
   arxiv: null
   owned: false
   breadth: focused
@@ -4900,8 +4815,8 @@ related:
   - annotation
   - clip
   license: mit
-  size: null
-  downloads: 303
+  size: 10K<n<100K
+  downloads: 704
   likes: 0
   created: '2026-05-29'
   modified: '2026-05-29'
@@ -4909,173 +4824,135 @@ related:
   owned: false
   breadth: focused
   language_count: 2
-- id: Benji-fish/amharic-corpus
-  owner: Benji-fish
-  name: amharic-corpus
-  kind: dataset
-  url: https://huggingface.co/datasets/Benji-fish/amharic-corpus
+- id: mradermacher/Llama-3.2-1B-Amharic-Instruct-GGUF
+  owner: mradermacher
+  name: Llama-3.2-1B-Amharic-Instruct-GGUF
+  kind: model
+  url: https://huggingface.co/mradermacher/Llama-3.2-1B-Amharic-Instruct-GGUF
   task: null
-  focus: data
+  focus: models
   languages:
   - Amharic
   topics:
-  - speech
-  - asr
-  - amharic
-  - ethiopia
-  - synthetic-speech
-  - call-center
-  license: cc-by-4.0
-  size: 100K<n<1M
-  downloads: 298
-  likes: 0
-  created: '2026-10-04'
-  modified: '2026-10-04'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: abdukuzi45/qwen3.5-amharic-4b-thinking-uncensored
-  owner: abdukuzi45
-  name: qwen3.5-amharic-4b-thinking-uncensored
-  kind: model
-  url: https://huggingface.co/abdukuzi45/qwen3.5-amharic-4b-thinking-uncensored
-  task: image-text-to-text
-  focus: models
-  languages: []
-  topics:
-  - qwen3_5
-  - image-text-to-text
-  - qwen
-  - multimodal
-  - text-generation
+  - gguf
+  - endpoints_compatible
   - conversational
   license: null
   size: null
-  downloads: 290
+  downloads: 674
   likes: 0
-  created: '2026-09-05'
-  modified: '2026-09-07'
+  created: '2024-11-05'
+  modified: '2024-11-05'
   arxiv: null
   owned: false
   breadth: focused
-  language_count: 0
-- id: Nexuss0781/Ethiopian-Curriculum-Books
-  owner: Nexuss0781
-  name: Ethiopian-Curriculum-Books
+  language_count: 1
+- id: Benji-fish/ethiopian-languages-speech-dataset
+  owner: Benji-fish
+  name: ethiopian-languages-speech-dataset
   kind: dataset
-  url: https://huggingface.co/datasets/Nexuss0781/Ethiopian-Curriculum-Books
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 10K<n<100K
-  downloads: 284
-  likes: 0
-  created: '2026-10-17'
-  modified: '2026-10-17'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: rasyosef/gpt2-mini-amharic-28k
-  owner: rasyosef
-  name: gpt2-mini-amharic-28k
-  kind: model
-  url: https://huggingface.co/rasyosef/gpt2-mini-amharic-28k
-  task: text-generation
-  focus: models
-  languages: []
-  topics:
-  - tensorboard
-  - gpt2
-  - text-generation
-  - text-generation-inference
-  - endpoints_compatible
-  license: null
-  size: null
-  downloads: 280
-  likes: 1
-  created: '2024-07-26'
-  modified: '2024-08-02'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: KYAGABA/combined_amharic_speech_dataset
-  owner: KYAGABA
-  name: combined_amharic_speech_dataset
-  kind: dataset
-  url: https://huggingface.co/datasets/KYAGABA/combined_amharic_speech_dataset
-  task: null
-  focus: data
-  languages: []
-  topics: []
-  license: null
-  size: 100K<n<1M
-  downloads: 270
-  likes: 0
-  created: '2024-12-15'
-  modified: '2024-12-15'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 0
-- id: leyu-amharic/leyu-amharic-gojjam-dialect
-  owner: leyu-amharic
-  name: leyu-amharic-gojjam-dialect
-  kind: dataset
-  url: https://huggingface.co/datasets/leyu-amharic/leyu-amharic-gojjam-dialect
+  url: https://huggingface.co/datasets/Benji-fish/ethiopian-languages-speech-dataset
   task: null
   focus: data
   languages:
   - Amharic
+  - Afaan Oromo
+  - Sidama
+  - Tigrinya
   topics:
   - amharic
+  - afaan-oromo
+  - sidama
+  - tigrinya
   - africa
   - ethiopia
-  - dialect
-  - speech
-  - asr
-  license: other
-  size: 10K<n<100K
-  downloads: 263
-  likes: 1
-  created: '2026-08-05'
-  modified: '2026-08-05'
+  license: cc-by-4.0
+  size: 1K<n<10K
+  downloads: 669
+  likes: 0
+  created: '2026-08-13'
+  modified: '2026-12-23'
   arxiv: null
   owned: false
   breadth: focused
-  language_count: 1
-- id: rasyosef/bert-medium-amharic
-  owner: rasyosef
-  name: bert-medium-amharic
+  language_count: 4
+- id: Lab-et/omnivoice-amharic
+  owner: Lab-et
+  name: omnivoice-amharic
   kind: model
-  url: https://huggingface.co/rasyosef/bert-medium-amharic
-  task: fill-mask
+  url: https://huggingface.co/Lab-et/omnivoice-amharic
+  task: text-to-speech
   focus: models
   languages:
   - Amharic
   topics:
-  - bert
-  - fill-mask
-  - endpoints_compatible
-  license: null
+  - omnivoice
+  - text-to-speech
+  - tts
+  - voice-cloning
+  - amharic
+  - discrete-diffusion
+  license: apache-2.0
   size: null
-  downloads: 251
+  downloads: 636
+  likes: 14
+  created: '2026-04-22'
+  modified: '2026-05-11'
+  arxiv: '2604.00688'
+  owned: false
+  breadth: focused
+  language_count: 3
+- id: SaarAI/Amharic-ASR-v3
+  owner: SaarAI
+  name: Amharic-ASR-v3
+  kind: model
+  url: https://huggingface.co/SaarAI/Amharic-ASR-v3
+  task: automatic-speech-recognition
+  focus: applications
+  languages:
+  - Amharic
+  topics:
+  - wav2vec2-bert
+  - automatic-speech-recognition
+  - amharic
+  - ethiopic
+  - telecom
+  - ctc
+  license: cc-by-4.0
+  size: null
+  downloads: 625
   likes: 1
-  created: '2024-06-16'
-  modified: '2024-06-27'
+  created: '2026-11-23'
+  modified: '2026-11-23'
+  arxiv: '2603.23654'
+  owned: false
+  breadth: focused
+  language_count: 2
+- id: NaolBM/amharic-audio
+  owner: NaolBM
+  name: amharic-audio
+  kind: dataset
+  url: https://huggingface.co/datasets/NaolBM/amharic-audio
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: apache-2.0
+  size: 10K<n<100K
+  downloads: 620
+  likes: 1
+  created: '2026-03-04'
+  modified: '2026-03-04'
   arxiv: null
   owned: false
   breadth: focused
   language_count: 1
-- id: rasyosef/Llama-3.2-400M-Amharic
+- id: rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia
   owner: rasyosef
-  name: Llama-3.2-400M-Amharic
+  name: Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia
   kind: model
-  url: https://huggingface.co/rasyosef/Llama-3.2-400M-Amharic
+  url: https://huggingface.co/rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia
   task: text-generation
   focus: models
   languages:
@@ -5083,49 +4960,24 @@ related:
   topics:
   - llama
   - text-generation
+  - conversational
   - text-generation-inference
   - endpoints_compatible
   license: null
   size: null
-  downloads: 249
-  likes: 3
-  created: '2024-11-26'
-  modified: '2025-08-05'
+  downloads: 615
+  likes: 1
+  created: '2025-03-19'
+  modified: '2025-03-19'
   arxiv: null
   owned: false
   breadth: focused
   language_count: 1
-- id: mradermacher/amharic_summarization_mt5-GGUF
-  owner: mradermacher
-  name: amharic_summarization_mt5-GGUF
-  kind: model
-  url: https://huggingface.co/mradermacher/amharic_summarization_mt5-GGUF
-  task: summarization
-  focus: applications
-  languages:
-  - Amharic
-  topics:
-  - gguf
-  - summarization
-  - amharic
-  - mt5
-  - low-resource
-  - endpoints_compatible
-  license: apache-2.0
-  size: null
-  downloads: 239
-  likes: 0
-  created: '2025-02-26'
-  modified: '2025-12-31'
-  arxiv: null
-  owned: false
-  breadth: focused
-  language_count: 1
-- id: leyu-amharic/leyu-amharic-shewa-dialect
-  owner: leyu-amharic
-  name: leyu-amharic-shewa-dialect
+- id: hadamard-2/leyu-amharic-gonder-dialect
+  owner: hadamard-2
+  name: leyu-amharic-gonder-dialect
   kind: dataset
-  url: https://huggingface.co/datasets/leyu-amharic/leyu-amharic-shewa-dialect
+  url: https://huggingface.co/datasets/hadamard-2/leyu-amharic-gonder-dialect
   task: null
   focus: data
   languages:
@@ -5138,39 +4990,216 @@ related:
   - speech
   - asr
   license: cc-by-4.0
-  size: 1K<n<10K
-  downloads: 238
-  likes: 1
-  created: '2026-08-05'
-  modified: '2026-08-05'
+  size: 10K<n<100K
+  downloads: 588
+  likes: 0
+  created: '2026-08-23'
+  modified: '2026-09-13'
   arxiv: null
   owned: false
   breadth: focused
   language_count: 1
-- id: rasyosef/bert-medium-amharic-finetuned-sentiment
-  owner: rasyosef
-  name: bert-medium-amharic-finetuned-sentiment
+- id: ethiopia-training/amharic-asr-workshop
+  owner: ethiopia-training
+  name: amharic-asr-workshop
+  kind: dataset
+  url: https://huggingface.co/datasets/ethiopia-training/amharic-asr-workshop
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: other
+  size: null
+  downloads: 562
+  likes: 0
+  created: '2026-10-10'
+  modified: '2026-10-11'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: SaarAI/waxal-amharic-combined-v2
+  owner: SaarAI
+  name: waxal-amharic-combined-v2
+  kind: dataset
+  url: https://huggingface.co/datasets/SaarAI/waxal-amharic-combined-v2
+  task: null
+  focus: data
+  languages:
+  - Amharic
+  topics: []
+  license: null
+  size: 100K<n<1M
+  downloads: 545
+  likes: 0
+  created: '2026-11-15'
+  modified: '2026-11-15'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: badrex/ethiopian-speech
+  owner: badrex
+  name: ethiopian-speech
+  kind: dataset
+  url: https://huggingface.co/datasets/badrex/ethiopian-speech
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 522
+  likes: 1
+  created: '2025-11-12'
+  modified: '2025-11-12'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: mradermacher/llama-2-7b-Amharic-finetuned-GGUF
+  owner: mradermacher
+  name: llama-2-7b-Amharic-finetuned-GGUF
   kind: model
-  url: https://huggingface.co/rasyosef/bert-medium-amharic-finetuned-sentiment
-  task: text-classification
+  url: https://huggingface.co/mradermacher/llama-2-7b-Amharic-finetuned-GGUF
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - gguf
+  - en
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 513
+  likes: 0
+  created: '2024-11-01'
+  modified: '2024-11-01'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: simonbutt/amharic-phi3-mini-pretrain-cp1-gguf
+  owner: simonbutt
+  name: amharic-phi3-mini-pretrain-cp1-gguf
+  kind: model
+  url: https://huggingface.co/simonbutt/amharic-phi3-mini-pretrain-cp1-gguf
+  task: null
+  focus: models
+  languages: []
+  topics:
+  - gguf
+  - mistral
+  - text-generation-inference
+  - unsloth
+  - en
+  - endpoints_compatible
+  license: apache-2.0
+  size: null
+  downloads: 498
+  likes: 0
+  created: '2024-07-07'
+  modified: '2024-07-07'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: badrex/amharic-speech
+  owner: badrex
+  name: amharic-speech
+  kind: dataset
+  url: https://huggingface.co/datasets/badrex/amharic-speech
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 492
+  likes: 0
+  created: '2025-10-30'
+  modified: '2025-10-30'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: rasyosef/Llama-3.2-1B-Amharic-Instruct
+  owner: rasyosef
+  name: Llama-3.2-1B-Amharic-Instruct
+  kind: model
+  url: https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic-Instruct
+  task: text-generation
+  focus: models
+  languages:
+  - Amharic
+  topics:
+  - llama
+  - text-generation
+  - conversational
+  - text-generation-inference
+  - endpoints_compatible
+  license: null
+  size: null
+  downloads: 488
+  likes: 0
+  created: '2024-11-04'
+  modified: '2024-11-04'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: yosefw/Llama-3.2-400M-Amharic-Poems-Stories
+  owner: yosefw
+  name: Llama-3.2-400M-Amharic-Poems-Stories
+  kind: model
+  url: https://huggingface.co/yosefw/Llama-3.2-400M-Amharic-Poems-Stories
+  task: text-generation
+  focus: models
+  languages: []
+  topics:
+  - tensorboard
+  - llama
+  - text-generation
+  - generated_from_trainer
+  - trl
+  - sft
+  license: null
+  size: null
+  downloads: 484
+  likes: 0
+  created: '2025-02-27'
+  modified: '2025-02-27'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: Abittee/amharic-speech-to-text-efa-v1-coreml
+  owner: Abittee
+  name: amharic-speech-to-text-efa-v1-coreml
+  kind: model
+  url: https://huggingface.co/Abittee/amharic-speech-to-text-efa-v1-coreml
+  task: automatic-speech-recognition
   focus: applications
   languages:
   - Amharic
   topics:
-  - bert
-  - text-classification
-  - text-embeddings-inference
-  - endpoints_compatible
-  license: null
+  - coreml
+  - amharic
+  - w2v-bert
+  - ctc
+  - ios
+  - automatic-speech-recognition
+  license: cc-by-sa-4.0
   size: null
-  downloads: 237
+  downloads: 471
   likes: 0
-  created: '2024-06-27'
-  modified: '2024-06-27'
+  created: '2026-11-20'
+  modified: '2026-11-20'
   arxiv: null
   owned: false
   breadth: focused
-  language_count: 1
+  language_count: 3
 - id: snapwre/afaan-oromoo-speech
   owner: snapwre
   name: afaan-oromoo-speech
@@ -5187,19 +5216,90 @@ related:
   - crowdsourced
   license: cc-by-4.0
   size: 1K<n<10K
-  downloads: 232
-  likes: 6
+  downloads: 428
+  likes: 9
   created: '2026-08-29'
   modified: '2026-08-30'
   arxiv: null
   owned: false
   breadth: focused
   language_count: 1
-- id: leyu-amharic/leyu-amharic-addis-ababa-dialect
-  owner: leyu-amharic
-  name: leyu-amharic-addis-ababa-dialect
+- id: smdebela/wav2vec2-amharic-prepared
+  owner: smdebela
+  name: wav2vec2-amharic-prepared
   kind: dataset
-  url: https://huggingface.co/datasets/leyu-amharic/leyu-amharic-addis-ababa-dialect
+  url: https://huggingface.co/datasets/smdebela/wav2vec2-amharic-prepared
+  task: null
+  focus: data
+  languages: []
+  topics: []
+  license: null
+  size: 10K<n<100K
+  downloads: 425
+  likes: 0
+  created: '2026-04-13'
+  modified: '2026-04-13'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 0
+- id: mradermacher/gemma-3-4b-tigrinya-qa-i1-GGUF
+  owner: mradermacher
+  name: gemma-3-4b-tigrinya-qa-i1-GGUF
+  kind: model
+  url: https://huggingface.co/mradermacher/gemma-3-4b-tigrinya-qa-i1-GGUF
+  task: null
+  focus: models
+  languages:
+  - Tigrinya
+  topics:
+  - gguf
+  - tigrinya
+  - gemma
+  - qa
+  - instruct
+  - low-resource
+  license: gemma
+  size: null
+  downloads: 422
+  likes: 0
+  created: '2025-07-24'
+  modified: '2025-12-18'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: tensorblock/luel_gemma-3-4b-tigrinya-GGUF
+  owner: tensorblock
+  name: luel_gemma-3-4b-tigrinya-GGUF
+  kind: model
+  url: https://huggingface.co/tensorblock/luel_gemma-3-4b-tigrinya-GGUF
+  task: text-generation
+  focus: models
+  languages:
+  - Tigrinya
+  topics:
+  - gguf
+  - tigrinya
+  - gemma
+  - text-generation
+  - sequence-modeling
+  - low-resource
+  license: gemma
+  size: null
+  downloads: 392
+  likes: 1
+  created: '2025-08-12'
+  modified: '2026-01-27'
+  arxiv: null
+  owned: false
+  breadth: focused
+  language_count: 1
+- id: gheero-Leyu/leyu-amharic-shewa-dialect
+  owner: gheero-Leyu
+  name: leyu-amharic-shewa-dialect
+  kind: dataset
+  url: https://huggingface.co/datasets/gheero-Leyu/leyu-amharic-shewa-dialect
   task: null
   focus: data
   languages:
@@ -5213,62 +5313,53 @@ related:
   - asr
   license: cc-by-4.0
   size: 1K<n<10K
-  downloads: 226
-  likes: 1
-  created: '2026-08-05'
+  downloads: 388
+  likes: 0
+  created: '2026-08-04'
   modified: '2026-08-05'
   arxiv: null
   owned: false
   breadth: focused
   language_count: 1
-- id: demeleww/Amharic_tokens
-  owner: demeleww
-  name: Amharic_tokens
+- id: yordanoswuletaw/amharic-pretraining-corpus
+  owner: yordanoswuletaw
+  name: amharic-pretraining-corpus
   kind: dataset
-  url: https://huggingface.co/datasets/demeleww/Amharic_tokens
+  url: https://huggingface.co/datasets/yordanoswuletaw/amharic-pretraining-corpus
   task: null
   focus: data
   languages:
   - Amharic
-  topics:
-  - omnivoice
-  - audio-tokens
-  - preprocessed
-  - tts
-  - amharic
-  - webdataset
+  topics: []
   license: apache-2.0
-  size: 10K<n<100K
-  downloads: 223
-  likes: 0
-  created: '2026-04-23'
-  modified: '2026-04-24'
-  arxiv: '2604.00688'
+  size: 100M<n<1B
+  downloads: 379
+  likes: 3
+  created: '2025-02-19'
+  modified: '2025-03-11'
+  arxiv: null
   owned: false
   breadth: focused
   language_count: 1
-- id: hadamard-2/leyu-amharic-gojjam-dialect
-  owner: hadamard-2
-  name: leyu-amharic-gojjam-dialect
-  kind: dataset
-  url: https://huggingface.co/datasets/hadamard-2/leyu-amharic-gojjam-dialect
+- id: mradermacher/Llama-3.2-1B-Amharic-GGUF
+  owner: mradermacher
+  name: Llama-3.2-1B-Amharic-GGUF
+  kind: model
+  url: https://huggingface.co/mradermacher/Llama-3.2-1B-Amharic-GGUF
   task: null
-  focus: data
+  focus: models
   languages:
   - Amharic
   topics:
-  - amharic
-  - africa
-  - ethiopia
-  - dialect
-  - speech
-  - asr
-  license: cc-by-4.0
-  size: 10K<n<100K
-  downloads: 215
+  - gguf
+  - endpoints_compatible
+  - conversational
+  license: null
+  size: null
+  downloads: 373
   likes: 0
-  created: '2026-08-23'
-  modified: '2026-09-13'
+  created: '2024-11-05'
+  modified: '2024-11-05'
   arxiv: null
   owned: false
   breadth: focused
