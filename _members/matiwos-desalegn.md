@@ -15,6 +15,7 @@ semantic_scholar:
 dblp:
 linkedin: "https://www.linkedin.com/in/matiwos-desalegn"
 twitter: Matdesalegn
+openalex: A5171013400
 ---
 
 Senior Data Engineer | Data architecture: lakehouses, CDC and governance | Fintech data platforms | AI on data and Amharic NLP research
